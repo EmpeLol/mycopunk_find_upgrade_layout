@@ -1,922 +1,930 @@
 {
   "version": 1,
+  "source": {"reference":"https://github.com/Zlogdan/mycoBuild/blob/main/site/public/data/game.json","referenceDate":"2026-11-12T19:44:38Z","conversion":"Bottom-left board coordinates; reflect source vertical index. Names and cell coordinates only; no source graphics or descriptions. Lead Flinger is user supplied. Special rules require in-game verification."},
   "presets": [
     {
       "name": "Lead Flinger",
       "shapes": [
-        {
-          "name": "",
-          "cells": [
-            [
-              0,
-              4
-            ],
-            [
-              1,
-              5
-            ],
-            [
-              2,
-              4
-            ],
-            [
-              3,
-              4
-            ],
-            [
-              3,
-              3
-            ],
-            [
-              3,
-              2
-            ]
-          ],
-          "color": "#e6194b",
-          "prism": false,
-          "adjacentTo": null,
-          "restrictionMode": "none",
-          "forbiddenCells": []
-        },
-        {
-          "name": "",
-          "cells": [
-            [
-              2,
-              5
-            ],
-            [
-              2,
-              4
-            ],
-            [
-              1,
-              4
-            ],
-            [
-              0,
-              4
-            ]
-          ],
-          "color": "#0082c8",
-          "prism": false,
-          "adjacentTo": null,
-          "restrictionMode": "none",
-          "forbiddenCells": []
-        },
-        {
-          "name": "",
-          "cells": [
-            [
-              0,
-              4
-            ],
-            [
-              1,
-              5
-            ],
-            [
-              2,
-              4
-            ],
-            [
-              1,
-              4
-            ]
-          ],
-          "color": "#f58231",
-          "prism": false,
-          "adjacentTo": null,
-          "restrictionMode": "none",
-          "forbiddenCells": []
-        },
-        {
-          "name": "",
-          "cells": [
-            [
-              0,
-              5
-            ],
-            [
-              0,
-              4
-            ],
-            [
-              0,
-              3
-            ],
-            [
-              0,
-              2
-            ]
-          ],
-          "color": "#911eb4",
-          "prism": false,
-          "adjacentTo": null,
-          "restrictionMode": "none",
-          "forbiddenCells": []
-        },
-        {
-          "name": "",
-          "cells": [
-            [
-              0,
-              3
-            ],
-            [
-              0,
-              4
-            ],
-            [
-              1,
-              4
-            ],
-            [
-              1,
-              5
-            ],
-            [
-              2,
-              4
-            ],
-            [
-              2,
-              3
-            ]
-          ],
-          "color": "#46f0f0",
-          "prism": false,
-          "adjacentTo": null,
-          "restrictionMode": "none",
-          "forbiddenCells": []
-        },
-        {
-          "name": "",
-          "cells": [
-            [
-              0,
-              4
-            ],
-            [
-              1,
-              5
-            ],
-            [
-              1,
-              4
-            ]
-          ],
-          "color": "#f032e6",
-          "prism": false,
-          "adjacentTo": null,
-          "restrictionMode": "none",
-          "forbiddenCells": []
-        },
-        {
-          "name": "",
-          "cells": [
-            [
-              0,
-              4
-            ],
-            [
-              1,
-              4
-            ],
-            [
-              1,
-              3
-            ],
-            [
-              2,
-              2
-            ]
-          ],
-          "color": "#d2f53c",
-          "prism": false,
-          "adjacentTo": null,
-          "restrictionMode": "none",
-          "forbiddenCells": []
-        },
-        {
-          "name": "",
-          "cells": [
-            [
-              0,
-              4
-            ],
-            [
-              1,
-              5
-            ],
-            [
-              1,
-              4
-            ],
-            [
-              1,
-              3
-            ]
-          ],
-          "color": "#fabebe",
-          "prism": false,
-          "adjacentTo": null,
-          "restrictionMode": "none",
-          "forbiddenCells": []
-        },
-        {
-          "name": "",
-          "cells": [
-            [
-              0,
-              5
-            ],
-            [
-              1,
-              5
-            ],
-            [
-              2,
-              4
-            ],
-            [
-              1,
-              4
-            ],
-            [
-              0,
-              4
-            ]
-          ],
-          "color": "#008080",
-          "prism": false,
-          "adjacentTo": null,
-          "restrictionMode": "none",
-          "forbiddenCells": []
-        },
-        {
-          "name": "",
-          "cells": [
-            [
-              0,
-              4
-            ],
-            [
-              1,
-              4
-            ],
-            [
-              2,
-              4
-            ],
-            [
-              3,
-              5
-            ],
-            [
-              4,
-              4
-            ]
-          ],
-          "color": "#e6beff",
-          "prism": false,
-          "adjacentTo": null,
-          "restrictionMode": "none",
-          "forbiddenCells": []
-        },
-        {
-          "name": "",
-          "cells": [
-            [
-              0,
-              5
-            ],
-            [
-              1,
-              5
-            ],
-            [
-              2,
-              5
-            ],
-            [
-              1,
-              4
-            ],
-            [
-              0,
-              3
-            ]
-          ],
-          "color": "#aa6e28",
-          "prism": false,
-          "adjacentTo": null,
-          "restrictionMode": "none",
-          "forbiddenCells": []
-        },
-        {
-          "name": "",
-          "cells": [
-            [
-              0,
-              5
-            ],
-            [
-              1,
-              5
-            ],
-            [
-              1,
-              4
-            ],
-            [
-              0,
-              3
-            ]
-          ],
-          "color": "#800000",
-          "prism": false,
-          "adjacentTo": null,
-          "restrictionMode": "none",
-          "forbiddenCells": []
-        },
-        {
-          "name": "",
-          "cells": [
-            [
-              1,
-              5
-            ],
-            [
-              0,
-              5
-            ],
-            [
-              0,
-              4
-            ],
-            [
-              1,
-              4
-            ],
-            [
-              1,
-              3
-            ]
-          ],
-          "color": "#aaffc3",
-          "prism": false,
-          "adjacentTo": null,
-          "restrictionMode": "none",
-          "forbiddenCells": []
-        },
-        {
-          "name": "",
-          "cells": [
-            [
-              2,
-              4
-            ],
-            [
-              1,
-              5
-            ],
-            [
-              0,
-              4
-            ],
-            [
-              0,
-              3
-            ]
-          ],
-          "color": "#808000",
-          "prism": false,
-          "adjacentTo": null,
-          "restrictionMode": "none",
-          "forbiddenCells": []
-        },
-        {
-          "name": "",
-          "cells": [
-            [
-              0,
-              5
-            ],
-            [
-              1,
-              5
-            ],
-            [
-              1,
-              4
-            ],
-            [
-              1,
-              3
-            ]
-          ],
-          "color": "#ffd8b1",
-          "prism": false,
-          "adjacentTo": null,
-          "restrictionMode": "none",
-          "forbiddenCells": []
-        },
-        {
-          "name": "",
-          "cells": [
-            [
-              0,
-              5
-            ],
-            [
-              0,
-              4
-            ],
-            [
-              1,
-              5
-            ],
-            [
-              2,
-              4
-            ],
-            [
-              2,
-              3
-            ]
-          ],
-          "color": "#000080",
-          "prism": false,
-          "adjacentTo": null,
-          "restrictionMode": "none",
-          "forbiddenCells": []
-        },
-        {
-          "name": "",
-          "cells": [
-            [
-              0,
-              5
-            ],
-            [
-              1,
-              5
-            ],
-            [
-              2,
-              4
-            ],
-            [
-              2,
-              5
-            ]
-          ],
-          "color": "#808080",
-          "prism": false,
-          "adjacentTo": null,
-          "restrictionMode": "none",
-          "forbiddenCells": []
-        },
-        {
-          "name": "",
-          "cells": [
-            [
-              0,
-              4
-            ],
-            [
-              1,
-              5
-            ],
-            [
-              2,
-              4
-            ]
-          ],
-          "color": "#ffe119",
-          "prism": false,
-          "adjacentTo": null,
-          "restrictionMode": "none",
-          "forbiddenCells": []
-        },
-        {
-          "name": "",
-          "cells": [
-            [
-              0,
-              5
-            ],
-            [
-              1,
-              5
-            ],
-            [
-              1,
-              4
-            ],
-            [
-              1,
-              3
-            ]
-          ],
-          "color": "#bfef45",
-          "prism": false,
-          "adjacentTo": null,
-          "restrictionMode": "none",
-          "forbiddenCells": []
-        },
-        {
-          "name": "",
-          "cells": [
-            [
-              0,
-              5
-            ],
-            [
-              0,
-              4
-            ],
-            [
-              1,
-              5
-            ]
-          ],
-          "color": "#82b1ff",
-          "prism": false,
-          "adjacentTo": null,
-          "restrictionMode": "none",
-          "forbiddenCells": []
-        },
-        {
-          "name": "",
-          "cells": [
-            [
-              0,
-              4
-            ],
-            [
-              1,
-              5
-            ],
-            [
-              2,
-              4
-            ],
-            [
-              1,
-              4
-            ]
-          ],
-          "color": "#ffd700",
-          "prism": false,
-          "adjacentTo": null,
-          "restrictionMode": "none",
-          "forbiddenCells": []
-        },
-        {
-          "name": "",
-          "cells": [
-            [
-              0,
-              5
-            ],
-            [
-              1,
-              5
-            ],
-            [
-              1,
-              4
-            ],
-            [
-              0,
-              4
-            ]
-          ],
-          "color": "#90ee90",
-          "prism": false,
-          "adjacentTo": null,
-          "restrictionMode": "none",
-          "forbiddenCells": []
-        },
-        {
-          "name": "",
-          "cells": [
-            [
-              2,
-              5
-            ],
-            [
-              2,
-              4
-            ]
-          ],
-          "color": "#ff7f50",
-          "prism": false,
-          "adjacentTo": null,
-          "restrictionMode": "none",
-          "forbiddenCells": []
-        },
-        {
-          "name": "",
-          "cells": [
-            [
-              0,
-              5
-            ],
-            [
-              1,
-              5
-            ],
-            [
-              2,
-              4
-            ],
-            [
-              2,
-              3
-            ]
-          ],
-          "color": "#87ceeb",
-          "prism": false,
-          "adjacentTo": null,
-          "restrictionMode": "none",
-          "forbiddenCells": []
-        },
-        {
-          "name": "",
-          "cells": [
-            [
-              2,
-              5
-            ],
-            [
-              3,
-              5
-            ],
-            [
-              2,
-              4
-            ],
-            [
-              1,
-              4
-            ],
-            [
-              1,
-              3
-            ]
-          ],
-          "color": "#ff69b4",
-          "prism": false,
-          "adjacentTo": null,
-          "restrictionMode": "none",
-          "forbiddenCells": []
-        },
-        {
-          "name": "",
-          "cells": [
-            [
-              0,
-              4
-            ],
-            [
-              1,
-              5
-            ],
-            [
-              1,
-              4
-            ]
-          ],
-          "color": "#cd5c5c",
-          "prism": false,
-          "adjacentTo": null,
-          "restrictionMode": "none",
-          "forbiddenCells": []
-        },
-        {
-          "name": "",
-          "cells": [
-            [
-              0,
-              5
-            ],
-            [
-              0,
-              4
-            ],
-            [
-              1,
-              5
-            ]
-          ],
-          "color": "#20b2aa",
-          "prism": false,
-          "adjacentTo": null,
-          "restrictionMode": "none",
-          "forbiddenCells": []
-        },
-        {
-          "name": "",
-          "cells": [
-            [
-              2,
-              5
-            ],
-            [
-              2,
-              4
-            ],
-            [
-              1,
-              4
-            ]
-          ],
-          "color": "#b0c4de",
-          "prism": false,
-          "adjacentTo": null,
-          "restrictionMode": "none",
-          "forbiddenCells": []
-        },
-        {
-          "name": "",
-          "cells": [
-            [
-              1,
-              3
-            ],
-            [
-              3,
-              3
-            ],
-            [
-              5,
-              3
-            ]
-          ],
-          "color": "#dda0dd",
-          "prism": false,
-          "adjacentTo": null,
-          "restrictionMode": "none",
-          "forbiddenCells": []
-        },
-        {
-          "name": "",
-          "cells": [
-            [
-              2,
-              4
-            ],
-            [
-              3,
-              4
-            ],
-            [
-              2,
-              3
-            ]
-          ],
-          "color": "#7fffd4",
-          "prism": false,
-          "adjacentTo": null,
-          "restrictionMode": "none",
-          "forbiddenCells": []
-        },
-        {
-          "name": "",
-          "cells": [
-            [
-              1,
-              3
-            ],
-            [
-              2,
-              2
-            ]
-          ],
-          "color": "#ffe4e1",
-          "prism": false,
-          "adjacentTo": null,
-          "restrictionMode": "none",
-          "forbiddenCells": []
-        },
-        {
-          "name": "",
-          "cells": [
-            [
-              2,
-              4
-            ],
-            [
-              2,
-              3
-            ],
-            [
-              1,
-              3
-            ]
-          ],
-          "color": "#6a5acd",
-          "prism": false,
-          "adjacentTo": null,
-          "restrictionMode": "none",
-          "forbiddenCells": []
-        },
-        {
-          "name": "",
-          "cells": [
-            [
-              1,
-              3
-            ],
-            [
-              2,
-              3
-            ],
-            [
-              2,
-              2
-            ]
-          ],
-          "color": "#2e8b57",
-          "prism": false,
-          "adjacentTo": null,
-          "restrictionMode": "none",
-          "forbiddenCells": []
-        },
-        {
-          "name": "",
-          "cells": [
-            [
-              1,
-              0
-            ]
-          ],
-          "color": "#ff8c00",
-          "prism": false,
-          "adjacentTo": null,
-          "restrictionMode": "bottom",
-          "forbiddenCells": []
-        }
+        {"name":"","cells":[[0,4],[1,5],[2,4],[3,4],[3,3],[3,2]],"color":"#e6194b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"","cells":[[2,5],[2,4],[1,4],[0,4]],"color":"#0082c8","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"","cells":[[0,4],[1,5],[2,4],[1,4]],"color":"#f58231","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"","cells":[[0,5],[0,4],[0,3],[0,2]],"color":"#911eb4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"","cells":[[0,3],[0,4],[1,4],[1,5],[2,4],[2,3]],"color":"#46f0f0","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"","cells":[[0,4],[1,5],[1,4]],"color":"#f032e6","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"","cells":[[0,4],[1,4],[1,3],[2,2]],"color":"#d2f53c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"","cells":[[0,4],[1,5],[1,4],[1,3]],"color":"#fabebe","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"","cells":[[0,5],[1,5],[2,4],[1,4],[0,4]],"color":"#008080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"","cells":[[0,4],[1,4],[2,4],[3,5],[4,4]],"color":"#e6beff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"","cells":[[0,5],[1,5],[2,5],[1,4],[0,3]],"color":"#aa6e28","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"","cells":[[0,5],[1,5],[1,4],[0,3]],"color":"#800000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"","cells":[[1,5],[0,5],[0,4],[1,4],[1,3]],"color":"#aaffc3","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"","cells":[[2,4],[1,5],[0,4],[0,3]],"color":"#808000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"","cells":[[0,5],[1,5],[1,4],[1,3]],"color":"#ffd8b1","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"","cells":[[0,5],[0,4],[1,5],[2,4],[2,3]],"color":"#000080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"","cells":[[0,5],[1,5],[2,4],[2,5]],"color":"#808080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"","cells":[[0,4],[1,5],[2,4]],"color":"#ffe119","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"","cells":[[0,5],[1,5],[1,4],[1,3]],"color":"#bfef45","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"","cells":[[0,5],[0,4],[1,5]],"color":"#82b1ff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"","cells":[[0,4],[1,5],[2,4],[1,4]],"color":"#ffd700","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"","cells":[[0,5],[1,5],[1,4],[0,4]],"color":"#90ee90","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"","cells":[[2,5],[2,4]],"color":"#ff7f50","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"","cells":[[0,5],[1,5],[2,4],[2,3]],"color":"#87ceeb","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"","cells":[[2,5],[3,5],[2,4],[1,4],[1,3]],"color":"#ff69b4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"","cells":[[0,4],[1,5],[1,4]],"color":"#cd5c5c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"","cells":[[0,5],[0,4],[1,5]],"color":"#20b2aa","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"","cells":[[2,5],[2,4],[1,4]],"color":"#b0c4de","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"","cells":[[1,3],[3,3],[5,3]],"color":"#dda0dd","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"","cells":[[2,4],[3,4],[2,3]],"color":"#7fffd4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"","cells":[[1,3],[2,2]],"color":"#ffe4e1","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"","cells":[[2,4],[2,3],[1,3]],"color":"#6a5acd","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"","cells":[[1,3],[2,3],[2,2]],"color":"#2e8b57","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"","cells":[[1,0]],"color":"#ff8c00","prism":false,"adjacentTo":null,"restrictionMode":"bottom","forbiddenCells":[]}
       ]
     },
     {
-      "name": "Weapon 2",
-      "shapes": []
+      "name": "Au-Si Jackrabbit",
+      "shapes": [
+        {"name":"Reactive Coating","cells":[[1,1],[2,1],[0,0]],"color":"#e6194b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Hot Reload","cells":[[1,1],[0,0],[1,0],[2,0]],"color":"#3cb44b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Immolator","cells":[[1,3],[2,3],[3,3],[0,2],[1,2],[0,1],[1,1],[1,0]],"color":"#0082c8","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Stand the Heat","cells":[[0,2],[0,1],[0,0]],"color":"#f58231","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Power Ricochet","cells":[[1,2],[0,1],[2,1],[0,0],[2,0]],"color":"#911eb4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Slam Fire","cells":[[0,1],[3,1],[0,0],[1,0],[2,0],[3,0]],"color":"#46f0f0","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Reinforced Coating","cells":[[1,1],[0,0],[1,0]],"color":"#f032e6","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Stable Grip","cells":[[1,2],[0,1],[0,0]],"color":"#d2f53c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Focus Spread","cells":[[0,3],[0,2],[0,1],[0,0]],"color":"#fabebe","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Wild Fire","cells":[[0,1],[1,1],[3,1],[4,1],[1,0],[2,0],[3,0]],"color":"#008080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Double Time","cells":[[0,0],[1,0]],"color":"#e6beff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Delicious Cores","cells":[[0,2],[0,1],[1,1],[1,0]],"color":"#aa6e28","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Hot Potato","cells":[[1,1],[1,0],[2,0],[3,0],[4,0]],"color":"#800000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Mag Extender","cells":[[0,2],[0,1],[0,0]],"color":"#aaffc3","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Heavy","cells":[[0,2],[0,1],[1,1],[0,0]],"color":"#808000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Ghosting","cells":[[0,0],[1,0],[2,0],[3,0],[4,0]],"color":"#ffd8b1","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Slideshot","cells":[[0,2],[0,1],[0,0]],"color":"#000080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Pesticide","cells":[[2,2],[1,1],[2,1],[3,1],[0,0]],"color":"#808080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Steady Aim","cells":[[0,1],[1,1],[1,0]],"color":"#ffe119","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Steadier Aim","cells":[[1,2],[0,1],[1,1],[0,0]],"color":"#bfef45","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Friction Compensators","cells":[[0,1],[1,1],[0,0],[1,0]],"color":"#82b1ff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Double Barrel","cells":[[1,1],[0,0],[2,0]],"color":"#ffd700","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Melting Point","cells":[[0,1],[1,1],[2,1],[0,0]],"color":"#90ee90","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Shell Packer","cells":[[0,1],[1,1],[0,0]],"color":"#ff7f50","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Fire In My Heart","cells":[[0,1],[1,1],[2,0],[3,0]],"color":"#87ceeb","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Molotov","cells":[[1,2],[2,2],[0,1],[2,1],[2,0]],"color":"#ff69b4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Opening Charge","cells":[[0,1],[1,1],[2,1],[3,1],[2,0],[3,0]],"color":"#cd5c5c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Simplest Solution","cells":[[0,2],[0,1],[1,1],[0,0]],"color":"#20b2aa","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"All Powdered Up","cells":[[1,2],[0,1],[1,1],[0,0]],"color":"#b0c4de","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Pummeler","cells":[[0,4],[0,3],[0,2],[0,1],[0,0]],"color":"#dda0dd","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]}
+      ]
     },
     {
-      "name": "Weapon 3",
-      "shapes": []
+      "name": "Diffraction Driver",
+      "shapes": [
+        {"name":"Terminal Velocity","cells":[[0,3],[1,3],[1,2],[1,1],[2,0]],"color":"#e6194b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"To Pieces","cells":[[0,1],[1,1],[0,0],[1,0]],"color":"#3cb44b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Radiant Prism","cells":[[0,1],[1,1],[2,1],[0,0],[2,0]],"color":"#0082c8","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Elemental Infusion","cells":[[0,1],[1,1],[2,1],[2,0]],"color":"#f58231","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Pocket Sniper","cells":[[0,3],[0,2],[0,1],[0,0]],"color":"#911eb4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Patient Gambler","cells":[[1,2],[0,1],[1,1],[2,1],[0,0]],"color":"#46f0f0","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Cryogenic Firing Chamber","cells":[[1,2],[0,1],[1,1],[1,0],[2,0]],"color":"#f032e6","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Gyrocopter","cells":[[0,1],[1,1],[2,0]],"color":"#d2f53c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Resonance Catapult","cells":[[1,3],[1,2],[1,1],[0,0]],"color":"#fabebe","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Generative Ions","cells":[[0,1],[1,1],[0,0]],"color":"#008080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Quadrabarrel","cells":[[0,1],[1,1],[2,1],[0,0]],"color":"#e6beff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Spliced Coilgun","cells":[[1,3],[1,2],[1,1],[0,0],[1,0]],"color":"#aa6e28","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Centrifugal Contraption","cells":[[1,1],[3,1],[0,0],[2,0]],"color":"#800000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Illegal Sprinting Technique","cells":[[1,1],[3,1],[0,0],[2,0]],"color":"#aaffc3","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Ionic Overfill","cells":[[0,1],[1,1],[2,0]],"color":"#808000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Kinetic Boosters","cells":[[0,1],[1,1],[1,0]],"color":"#ffd8b1","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Disarmament","cells":[[0,1],[1,1],[2,1],[2,0]],"color":"#000080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Firecracker","cells":[[0,1],[1,1],[2,1],[0,0],[2,0]],"color":"#808080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Quite the Tussle","cells":[[0,2],[0,1],[1,1],[2,0]],"color":"#ffe119","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Virtual Muscle Memory","cells":[[0,1],[0,0]],"color":"#bfef45","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Aerial Refueling","cells":[[0,1],[1,1],[1,0],[2,0]],"color":"#82b1ff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Full Potential","cells":[[0,1],[1,1],[0,0],[1,0]],"color":"#ffd700","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"A Safe Place","cells":[[0,1],[1,1],[2,0]],"color":"#90ee90","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Capacity Waiver, Section B","cells":[[0,0]],"color":"#ff7f50","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Volatile Packaging","cells":[[0,1],[1,1],[3,1],[1,0],[2,0]],"color":"#87ceeb","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Saxonite Dampeners","cells":[[0,2],[0,1],[0,0],[1,0]],"color":"#ff69b4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Skull Cracker","cells":[[0,3],[0,2],[0,1],[0,0]],"color":"#cd5c5c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Ice Pick","cells":[[0,2],[1,2],[1,1],[2,0]],"color":"#20b2aa","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Frostbiter","cells":[[0,2],[1,2],[1,1],[0,0]],"color":"#b0c4de","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]}
+      ]
     },
     {
-      "name": "Weapon 4",
-      "shapes": []
+      "name": "DMLR",
+      "shapes": [
+        {"name":"Corrosive Laser","cells":[[0,2],[1,2],[1,1],[2,0]],"color":"#e6194b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Two Way Charging","cells":[[2,1],[1,0],[2,0],[3,0],[4,0]],"color":"#3cb44b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Incendiary Laser","cells":[[0,2],[0,1],[1,1],[0,0]],"color":"#0082c8","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Shocking Laser","cells":[[1,2],[0,1],[1,1],[1,0]],"color":"#f58231","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Tainted Exhaust","cells":[[1,2],[0,1],[2,1],[0,0]],"color":"#911eb4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Engineering Nanites","cells":[[1,1],[0,0],[1,0],[2,0]],"color":"#46f0f0","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Assist Charge","cells":[[1,1],[0,0],[2,0]],"color":"#f032e6","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Hot Swap","cells":[[0,1],[1,1],[2,1],[3,1],[0,0]],"color":"#d2f53c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Shredder","cells":[[1,1],[2,1],[3,1],[0,0],[2,0]],"color":"#fabebe","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Trifecta","cells":[[0,1],[1,1],[2,0]],"color":"#008080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Power Core","cells":[[0,1],[1,1],[2,1],[1,0]],"color":"#e6beff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Overcharge Cycling","cells":[[1,1],[3,1],[1,0],[2,0]],"color":"#aa6e28","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Rapid Charge","cells":[[1,2],[0,1],[1,1],[1,0]],"color":"#800000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Hazard Recycling","cells":[[1,2],[1,1],[1,0]],"color":"#aaffc3","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Hard-Light Bypass","cells":[[0,0],[1,0],[2,0],[3,0]],"color":"#808000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Reorganized Reserves","cells":[[1,1],[2,1],[0,0]],"color":"#ffd8b1","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Long Scope","cells":[[0,2],[0,1],[0,0]],"color":"#000080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Autocycler","cells":[[1,1],[2,1],[3,1],[1,0],[2,0],[3,0]],"color":"#808080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Sturdy","cells":[[1,2],[0,1],[0,0]],"color":"#ffe119","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Triple","cells":[[0,2],[0,1],[0,0]],"color":"#bfef45","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Arc Lightning","cells":[[0,3],[1,3],[1,2],[2,1],[2,0]],"color":"#82b1ff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Feedback Amplifier","cells":[[0,1],[1,1],[1,0]],"color":"#ffd700","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Coronal Ejection","cells":[[0,2],[1,2],[0,1],[1,1],[0,0],[1,0]],"color":"#90ee90","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Voltaic Battery","cells":[[1,2],[0,1],[2,1],[0,0],[1,0],[2,0]],"color":"#ff7f50","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Quickswap Cartridge","cells":[[0,0],[1,0],[2,0]],"color":"#87ceeb","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Aux Reserves","cells":[[0,2],[0,1],[0,0]],"color":"#ff69b4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Photon Surge","cells":[[0,1],[1,1],[2,0],[3,0]],"color":"#cd5c5c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Kinetic Impossibility","cells":[[0,1],[0,0],[1,0]],"color":"#20b2aa","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Demonstrator's Trick","cells":[[1,2],[1,1],[0,0]],"color":"#b0c4de","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Heavy Hitting","cells":[[0,1],[1,1],[2,0]],"color":"#dda0dd","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Pulverizer","cells":[[1,1],[3,1],[0,0],[1,0],[2,0]],"color":"#7fffd4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Beam Amplifier","cells":[[0,1],[1,1],[0,0]],"color":"#ffe4e1","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Kinetic Amplifier","cells":[[0,1],[1,1],[0,0],[1,0]],"color":"#6a5acd","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Concussive Wave","cells":[[1,2],[2,2],[0,1],[0,0],[1,0],[2,0]],"color":"#2e8b57","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Stormcloud Accumulator","cells":[[0,3],[0,2],[0,1],[0,0]],"color":"#ff8c00","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]}
+      ]
     },
     {
-      "name": "Weapon 5",
-      "shapes": []
+      "name": "FR.15833 Plate Launcher",
+      "shapes": [
+        {"name":"Damage Arc","cells":[[1,1],[3,1],[0,0],[1,0],[2,0],[3,0]],"color":"#e6194b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Decay Plates","cells":[[0,1],[1,1],[2,1],[1,0]],"color":"#3cb44b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Power Recall","cells":[[1,1],[3,1],[0,0],[1,0],[2,0],[3,0]],"color":"#0082c8","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Electrified Plates","cells":[[0,1],[1,1],[2,1],[2,0]],"color":"#f58231","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Compressed Plate Storage","cells":[[0,1],[1,1],[2,1],[0,0],[1,0],[2,0]],"color":"#911eb4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Bouncy Plates","cells":[[0,0],[1,0],[2,0]],"color":"#46f0f0","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Impulse Redirection","cells":[[0,2],[0,1],[0,0]],"color":"#f032e6","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Storage Surplus","cells":[[0,0],[1,0],[2,0],[3,0]],"color":"#d2f53c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Weight Rebalanced","cells":[[0,1],[1,1],[2,1],[2,0]],"color":"#fabebe","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Aerodynamic Plates","cells":[[2,2],[1,1],[2,1],[0,0]],"color":"#008080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Salad Plates","cells":[[1,3],[0,2],[0,1],[0,0],[1,0]],"color":"#e6beff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Improvised Explosives","cells":[[0,1],[1,1],[2,1],[0,0],[2,0]],"color":"#aa6e28","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Shockwave","cells":[[1,2],[0,1],[2,1],[0,0],[2,0]],"color":"#800000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Return to Receiver","cells":[[1,1],[2,1],[3,1],[0,0],[4,0]],"color":"#aaffc3","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Double A","cells":[[1,1],[2,1],[0,0]],"color":"#808000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Sharper Edges","cells":[[1,2],[2,2],[0,1],[1,1],[2,1],[0,0]],"color":"#ffd8b1","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Shish Kebab","cells":[[1,3],[1,2],[1,1],[0,0],[1,0],[2,0]],"color":"#000080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Tungsten Cube","cells":[[1,1],[0,0],[1,0],[2,0]],"color":"#808080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Slap-Job","cells":[[0,1],[0,0],[1,0],[2,0]],"color":"#ffe119","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Auto-Demolition","cells":[[0,1],[1,1],[0,0],[1,0]],"color":"#bfef45","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Painter's Attachment","cells":[[0,1],[1,1],[2,0]],"color":"#82b1ff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Nice Catch","cells":[[0,1],[1,1],[2,1],[2,0]],"color":"#ffd700","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Fencing Construction","cells":[[2,2],[1,1],[2,1],[0,0],[2,0]],"color":"#90ee90","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Charge Recycling","cells":[[1,2],[2,2],[0,1],[1,1],[3,1],[2,0]],"color":"#ff7f50","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Pole Alignment","cells":[[0,1],[1,1],[1,0]],"color":"#87ceeb","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Rail-Tuning","cells":[[0,0],[1,0],[2,0],[3,0]],"color":"#ff69b4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Simple Inertia","cells":[[0,2],[0,1],[1,1],[2,0]],"color":"#cd5c5c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"High Ground","cells":[[1,1],[2,1],[3,1],[1,0]],"color":"#20b2aa","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Clearing Plasma","cells":[[0,0],[1,0],[2,0],[3,0]],"color":"#b0c4de","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Becall","cells":[[1,2],[0,1],[1,1],[2,0]],"color":"#dda0dd","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Vector Interdiction","cells":[[0,2],[1,2],[0,1],[1,1],[0,0]],"color":"#7fffd4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Charging Port","cells":[[0,0],[1,0],[2,0],[3,0]],"color":"#ffe4e1","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]}
+      ]
     },
     {
-      "name": "Weapon 6",
-      "shapes": []
+      "name": "Globbler",
+      "shapes": [
+        {"name":"Globblin","cells":[[0,2],[0,1],[0,0]],"color":"#e6194b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Gunpowder Packing","cells":[[0,1],[1,1],[2,0]],"color":"#3cb44b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Shrunken Container","cells":[[0,0],[1,0],[2,0]],"color":"#0082c8","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Pack Eater","cells":[[0,1],[1,1],[0,0]],"color":"#f58231","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Pressure Cooker","cells":[[0,3],[1,3],[0,2],[1,2],[2,2]],"color":"#911eb4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Full Spectrum","cells":[[1,1],[2,1],[3,1],[0,0],[4,0]],"color":"#46f0f0","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"The Glob","cells":[[0,0],[1,0],[2,0]],"color":"#f032e6","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Glob Balloons","cells":[[0,1],[1,1],[2,1],[1,0],[2,0]],"color":"#d2f53c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Pocket Replication","cells":[[1,1],[0,0],[1,0]],"color":"#fabebe","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Heavy Globs","cells":[[0,2],[0,1],[0,0],[1,0]],"color":"#008080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Globulous Excitement","cells":[[1,1],[0,0],[1,0]],"color":"#e6beff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Slipper Shoes","cells":[[1,1],[0,0],[1,0]],"color":"#aa6e28","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Replicator Resistance","cells":[[1,1],[0,0],[1,0]],"color":"#800000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Instant Detonation","cells":[[0,3],[0,2],[0,1],[0,0]],"color":"#aaffc3","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Volatile Acid","cells":[[1,2],[2,1],[0,0],[1,0],[2,0]],"color":"#808000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Glorb","cells":[[0,1],[1,1],[0,0]],"color":"#ffd8b1","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Triagon","cells":[[1,2],[2,2],[3,2],[0,1],[1,1],[2,1],[3,1],[4,1],[2,0]],"color":"#000080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Improved Replication","cells":[[0,2],[0,1],[0,0]],"color":"#808080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Auto-Replicator","cells":[[0,2],[0,1],[0,0]],"color":"#ffe119","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Volatile Element","cells":[[0,2],[1,2],[3,2],[2,1]],"color":"#bfef45","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Flood","cells":[[0,1],[1,1],[2,1],[3,1],[4,1],[4,0]],"color":"#82b1ff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Globulous Siphon","cells":[[0,2],[1,2],[2,2],[0,1],[1,1],[0,0],[1,0]],"color":"#ffd700","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Flash Flood","cells":[[0,1],[1,1],[0,0],[2,0]],"color":"#90ee90","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Forceful Expulsion","cells":[[0,1],[1,1],[1,0]],"color":"#ff7f50","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Impact Funnel","cells":[[1,2],[0,1],[1,1],[2,1],[3,1],[2,0]],"color":"#87ceeb","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Solidified Acid","cells":[[1,1],[0,0],[1,0]],"color":"#ff69b4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]}
+      ]
     },
     {
-      "name": "Weapon 7",
-      "shapes": []
+      "name": "Gunship Cannon",
+      "shapes": [
+        {"name":"Hard Ricochet","cells":[[1,2],[0,1],[1,1],[2,1],[0,0],[2,0]],"color":"#e6194b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Firmly Planted","cells":[[1,1],[2,1],[0,0],[1,0],[2,0],[3,0]],"color":"#3cb44b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Heavy Munitions","cells":[[2,1],[3,1],[2,0],[3,0]],"color":"#0082c8","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Overclocked Firing Chamber","cells":[[1,2],[2,2],[0,1],[1,1],[1,0]],"color":"#f58231","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Industrial Feed Mechanism","cells":[[0,3],[1,3],[2,3],[1,2],[1,1],[1,0]],"color":"#911eb4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Elemental Munitions","cells":[[1,3],[1,2],[3,2],[0,1],[2,1]],"color":"#46f0f0","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Higher Caliber","cells":[[1,3],[2,3],[1,2],[3,2],[0,1],[2,1],[1,0],[2,0]],"color":"#f032e6","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Point Demolition","cells":[[0,1],[1,1],[2,1],[0,0],[2,0]],"color":"#d2f53c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Sawed Off","cells":[[0,2],[1,2],[2,2],[0,1],[0,0]],"color":"#fabebe","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Stabilizers","cells":[[0,0],[1,0]],"color":"#008080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Gunship","cells":[[1,1],[2,1],[3,1],[0,0],[4,0]],"color":"#e6beff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Safety \"Regulations\"","cells":[[1,3],[1,2],[0,1],[1,1],[2,1],[1,0]],"color":"#aa6e28","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Drag Caps","cells":[[0,2],[0,1],[1,1],[0,0]],"color":"#800000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Ballistic Charger","cells":[[0,2],[2,2],[0,1],[1,1],[2,1],[0,0],[1,0],[2,0]],"color":"#aaffc3","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Missile Bay","cells":[[0,1],[1,1],[2,1],[3,1],[0,0],[1,0]],"color":"#808000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Tinderbox","cells":[[1,2],[2,2],[0,1],[1,1],[2,1],[2,0]],"color":"#ffd8b1","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Frantic Fingers","cells":[[0,1],[0,0],[1,0],[2,0]],"color":"#000080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Adaptive Stabilizers","cells":[[1,1],[0,0],[1,0],[2,0]],"color":"#808080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Purple Prism","cells":[[1,1],[0,0],[1,0]],"color":"#ffe119","prism":true,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Yellow Prism","cells":[[1,1],[0,0],[1,0]],"color":"#bfef45","prism":true,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Blue Prism","cells":[[0,1],[1,1],[0,0]],"color":"#82b1ff","prism":true,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Green Prism","cells":[[0,1],[1,1],[0,0]],"color":"#ffd700","prism":true,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Hull Piercer","cells":[[0,3],[1,3],[1,2],[0,1],[1,1],[0,0]],"color":"#90ee90","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Hold-Plating","cells":[[1,2],[0,1],[1,1],[0,0],[1,0]],"color":"#ff7f50","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Magnetic Loader","cells":[[1,1],[0,0],[2,0]],"color":"#87ceeb","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Cargo Storage","cells":[[1,2],[0,1],[1,1],[0,0]],"color":"#ff69b4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Thumper","cells":[[0,0],[1,0],[2,0],[3,0]],"color":"#cd5c5c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Blowback Redirect","cells":[[0,2],[0,1],[0,0]],"color":"#20b2aa","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Unarmored","cells":[[0,3],[0,2],[0,1],[0,0]],"color":"#b0c4de","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Lagrange Halo","cells":[[1,2],[2,1],[0,0],[1,0],[2,0]],"color":"#dda0dd","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]}
+      ]
     },
     {
-      "name": "Weapon 8",
-      "shapes": []
+      "name": "Shocklance",
+      "shapes": [
+        {"name":"Compressor","cells":[[0,1],[1,1],[2,1],[1,0]],"color":"#e6194b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Railshot","cells":[[0,2],[0,1],[0,0],[1,0]],"color":"#3cb44b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Micro Detonators","cells":[[0,2],[1,2],[2,2],[0,1],[1,1],[2,1],[1,0]],"color":"#0082c8","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Auxiliary Chargers","cells":[[0,0],[1,0],[2,0]],"color":"#f58231","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Black Market Battery","cells":[[0,2],[1,2],[2,2],[1,1],[1,0]],"color":"#911eb4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Battery Recursion","cells":[[1,2],[2,2],[3,2],[0,1],[3,1],[0,0]],"color":"#46f0f0","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Extra Capacitors","cells":[[2,1],[0,0],[1,0],[2,0]],"color":"#f032e6","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Fwoosh","cells":[[0,1],[1,1],[0,0]],"color":"#d2f53c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Fester","cells":[[1,1],[2,1],[0,0],[1,0],[2,0]],"color":"#fabebe","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Half Cocked","cells":[[0,0],[1,0],[2,0],[3,0]],"color":"#008080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Laying Cable","cells":[[1,1],[2,1],[0,0]],"color":"#e6beff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Splintered Lance","cells":[[1,2],[0,1],[1,1],[0,0],[1,0]],"color":"#aa6e28","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Swing Through","cells":[[0,1],[1,1],[0,0],[2,0]],"color":"#800000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Subway","cells":[[1,1],[0,0],[1,0],[2,0]],"color":"#aaffc3","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Killing Field","cells":[[0,1],[1,1],[2,1],[3,1],[4,0]],"color":"#808000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Notched Breakpoint","cells":[[0,0],[1,0]],"color":"#ffd8b1","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Coil Extension","cells":[[0,0],[1,0]],"color":"#000080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Skewer","cells":[[0,1],[1,1],[2,0],[3,0]],"color":"#808080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Gladiator's Pockets","cells":[[0,2],[0,1],[0,0]],"color":"#ffe119","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Triple A","cells":[[0,1],[1,1],[0,0],[1,0]],"color":"#bfef45","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Squire Supplier","cells":[[0,1],[1,1],[1,0]],"color":"#82b1ff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Auger Subroutine","cells":[[1,1],[2,1],[0,0],[2,0]],"color":"#ffd700","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Storm's Eye","cells":[[0,1],[1,1],[0,0],[1,0]],"color":"#90ee90","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Coated Coils","cells":[[0,1],[0,0]],"color":"#ff7f50","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Crescendo","cells":[[0,2],[1,2],[1,1],[0,0]],"color":"#87ceeb","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Forward Charge","cells":[[1,1],[0,0],[1,0]],"color":"#ff69b4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Ready and Waiting","cells":[[1,2],[1,1],[0,0],[2,0]],"color":"#cd5c5c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Gearshift","cells":[[1,2],[1,1],[0,0],[1,0]],"color":"#20b2aa","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Flurrying Configuration","cells":[[0,1],[1,1],[2,0]],"color":"#b0c4de","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Centripetal Cornering","cells":[[1,1],[0,0]],"color":"#dda0dd","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Fisticuffs","cells":[[0,1],[1,1],[1,0]],"color":"#7fffd4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]}
+      ]
     },
     {
-      "name": "Weapon 9",
-      "shapes": []
+      "name": "Swarm Launcher",
+      "shapes": [
+        {"name":"Electrified Pellets","cells":[[0,3],[1,3],[1,2],[3,2],[2,1],[2,0]],"color":"#e6194b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Large Energy Storage","cells":[[0,2],[1,2],[1,1],[0,0]],"color":"#3cb44b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Rapid Pollination","cells":[[0,1],[1,1],[1,0],[2,0]],"color":"#0082c8","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Scatterburst","cells":[[0,1],[1,1],[2,1],[0,0],[1,0],[2,0]],"color":"#f58231","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Precise Targeting","cells":[[0,0],[1,0],[2,0]],"color":"#911eb4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Remote Control","cells":[[0,0],[1,0],[2,0]],"color":"#46f0f0","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"High Caliber Pellets","cells":[[0,1],[1,1],[2,1],[0,0],[2,0]],"color":"#f032e6","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Explosive Pellets","cells":[[0,2],[1,2],[3,2],[1,1],[2,1],[1,0],[2,0],[3,0]],"color":"#d2f53c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Swarm Reserves","cells":[[0,1],[1,1],[0,0],[1,0]],"color":"#fabebe","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"The Hive Must Grow","cells":[[0,1],[1,1],[0,0]],"color":"#008080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Cross Pollination","cells":[[0,1],[1,1],[2,1],[3,1]],"color":"#e6beff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Atmospheric Energizers","cells":[[1,1],[2,1],[3,1],[4,0]],"color":"#aa6e28","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Autoswarm","cells":[[1,1],[2,1],[3,1],[0,0]],"color":"#800000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Power Redistribution","cells":[[1,1],[0,0],[2,0]],"color":"#aaffc3","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Quick Release","cells":[[1,1],[2,1],[0,0]],"color":"#808000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Overload Contingency","cells":[[0,1],[1,1],[0,0],[1,0]],"color":"#ffd8b1","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Static Reload","cells":[[0,1],[1,1],[1,0]],"color":"#000080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Blitz Planting","cells":[[0,0],[1,0],[2,0],[3,0]],"color":"#808080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Munition Siphon","cells":[[1,2],[2,2],[0,1],[1,1],[2,0]],"color":"#ffe119","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Mitosis","cells":[[0,2],[1,2],[2,2],[1,1],[1,0]],"color":"#bfef45","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Breeding Season","cells":[[1,2],[0,1],[1,1],[2,1],[0,0]],"color":"#82b1ff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Tight Planting","cells":[[0,2],[1,2],[0,1]],"color":"#ffd700","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Sprinkler","cells":[[0,0],[1,0],[2,0],[3,0]],"color":"#90ee90","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Crop Duster","cells":[[1,1],[3,1],[2,0],[3,0]],"color":"#ff7f50","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Quick Grouping","cells":[[0,2],[0,1],[1,1],[0,0]],"color":"#87ceeb","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Portable Solar Array","cells":[[0,2],[1,2],[1,1],[2,0]],"color":"#ff69b4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Wait Charging","cells":[[0,3],[1,3],[1,2],[0,1],[0,0]],"color":"#cd5c5c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Migration","cells":[[0,1],[1,1],[3,1],[4,1],[2,0]],"color":"#20b2aa","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Over Extended","cells":[[0,1],[1,1],[2,0]],"color":"#b0c4de","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Tool for the Job","cells":[[0,1],[1,1],[0,0],[1,0]],"color":"#dda0dd","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Guidance Array","cells":[[0,1],[1,1],[2,0],[3,0]],"color":"#7fffd4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]}
+      ]
     },
     {
-      "name": "Weapon 10",
-      "shapes": []
+      "name": "The Accelerator",
+      "shapes": [
+        {"name":"Quick Reset","cells":[[1,3],[0,2],[0,1],[0,0]],"color":"#e6194b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Kinetic Optimization","cells":[[1,1],[2,1],[0,0]],"color":"#3cb44b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Shaved Projectiles","cells":[[0,1],[0,0],[1,0]],"color":"#0082c8","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Three-In-One","cells":[[1,1],[2,1],[3,1],[0,0]],"color":"#f58231","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Unstable Recursion","cells":[[0,1],[1,1],[2,1],[1,0]],"color":"#911eb4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Ruptured Spleen","cells":[[0,3],[0,2],[1,2],[0,1],[1,1],[0,0]],"color":"#46f0f0","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Number 5, To Go","cells":[[0,0],[1,0],[2,0]],"color":"#f032e6","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Remote Charging","cells":[[1,2],[0,1],[2,1],[2,0]],"color":"#d2f53c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Miniaturized Warp Core","cells":[[0,2],[0,1],[0,0]],"color":"#fabebe","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Inertia Accelerant","cells":[[1,2],[0,1],[2,1],[0,0]],"color":"#008080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Feedback Loop","cells":[[1,2],[0,1],[2,1],[0,0]],"color":"#e6beff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Payback","cells":[[1,2],[2,2],[3,2],[0,1],[0,0]],"color":"#aa6e28","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Wasp Gun","cells":[[0,1],[1,1],[0,0],[1,0]],"color":"#800000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Queen's Cannons","cells":[[1,1],[2,1],[0,0]],"color":"#aaffc3","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Awaken The Hive","cells":[[0,1],[1,1],[1,0],[2,0]],"color":"#808000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Requeening","cells":[[0,0],[1,0],[2,0],[3,0]],"color":"#ffd8b1","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Oxythane's Promise","cells":[[1,1],[3,1],[0,0],[1,0],[2,0]],"color":"#000080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Honey Sweet","cells":[[1,1],[0,0],[1,0]],"color":"#808080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Slipspace Bullet Transfer","cells":[[0,1],[1,1],[2,1],[0,0],[2,0]],"color":"#ffe119","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Shake The Nest","cells":[[0,3],[0,2],[0,1],[0,0]],"color":"#bfef45","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Flash Charge","cells":[[0,1],[1,1],[1,0]],"color":"#82b1ff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Full-Auto Trigger","cells":[[1,1],[0,0],[2,0]],"color":"#ffd700","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Sweet Heavens","cells":[[0,1],[1,1],[0,0],[1,0]],"color":"#90ee90","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Shocker","cells":[[1,2],[1,1],[2,1],[0,0]],"color":"#ff7f50","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Hair Trigger","cells":[[1,1],[0,0],[1,0]],"color":"#87ceeb","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Combustive Rounds","cells":[[1,1],[0,0],[1,0],[2,0]],"color":"#ff69b4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Energy Cohesion","cells":[[0,2],[0,1],[0,0]],"color":"#cd5c5c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Payload Amplifier","cells":[[0,1],[0,0],[1,0]],"color":"#20b2aa","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Size Them Up","cells":[[0,1],[1,1],[2,0]],"color":"#b0c4de","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Momentum Impact","cells":[[0,1],[1,1],[2,1],[2,0]],"color":"#dda0dd","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"The Royal Jelly of Hazaran","cells":[[0,1],[1,1],[1,0],[2,0]],"color":"#7fffd4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Confident Queen","cells":[[0,1],[1,1],[1,0]],"color":"#ffe4e1","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]}
+      ]
     },
     {
-      "name": "Weapon 11",
-      "shapes": []
+      "name": "The Carver",
+      "shapes": [
+        {"name":"Nutritious Cores","cells":[[1,3],[0,2],[0,1],[0,0],[1,0]],"color":"#e6194b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Sharing Lunch","cells":[[0,1],[1,1],[0,0]],"color":"#3cb44b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Rush","cells":[[0,1],[1,1],[3,1],[4,1],[2,0]],"color":"#0082c8","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Overheat System","cells":[[1,3],[1,2],[2,2],[0,1],[2,1],[0,0]],"color":"#f58231","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Super Magnet","cells":[[0,1],[1,1],[3,1],[1,0],[2,0],[3,0]],"color":"#911eb4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Swinging Technique","cells":[[0,1],[1,1],[3,1],[2,0]],"color":"#46f0f0","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Blade Extenders","cells":[[0,1],[1,1],[2,0]],"color":"#f032e6","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Additional RAM Stick","cells":[[0,1],[1,1],[1,0]],"color":"#d2f53c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"RAM Storage","cells":[[0,1],[0,0],[1,0]],"color":"#fabebe","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Greedy Fuck","cells":[[1,1],[0,0],[1,0],[2,0]],"color":"#008080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Shocking Adrenaline","cells":[[1,1],[0,0]],"color":"#e6beff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Repairing Exhaust","cells":[[0,1],[1,1],[2,1],[1,0]],"color":"#aa6e28","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Heavy Pockets","cells":[[0,1],[1,1],[0,0],[1,0]],"color":"#800000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Rage","cells":[[1,2],[0,1],[1,1],[2,1],[0,0],[1,0],[2,0]],"color":"#aaffc3","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Blood Rampage","cells":[[1,1],[2,1],[0,0],[2,0]],"color":"#808000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Blood Coating","cells":[[0,2],[1,2],[0,1],[0,0]],"color":"#ffd8b1","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Blood Bucket","cells":[[0,1],[1,1],[2,0]],"color":"#000080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Blood Efficiency","cells":[[0,1],[1,1],[2,1],[0,0],[2,0]],"color":"#808080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Bloody Jumping","cells":[[0,3],[0,2],[0,1]],"color":"#ffe119","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Deflector","cells":[[0,1],[1,1],[2,0],[3,0]],"color":"#bfef45","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Big Deflector","cells":[[1,1],[0,0],[1,0],[2,0]],"color":"#82b1ff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Slippery Blood","cells":[[0,1],[1,1],[0,0],[1,0]],"color":"#ffd700","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Blood Lightning","cells":[[0,1],[1,1],[2,1],[0,0]],"color":"#90ee90","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Ignition Recharge","cells":[[0,1],[1,1],[1,0],[2,0]],"color":"#ff7f50","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Corrosive Coating","cells":[[1,2],[2,2],[0,1],[0,0]],"color":"#87ceeb","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Safety Warning","cells":[[1,1],[2,1],[0,0],[1,0]],"color":"#ff69b4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Aim For The Liver","cells":[[1,1],[3,1],[0,0],[2,0]],"color":"#cd5c5c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Lockdown","cells":[[1,2],[0,1],[1,1],[0,0]],"color":"#20b2aa","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Turkey's Bloodlust","cells":[[0,1],[1,1],[2,0],[3,0]],"color":"#b0c4de","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]}
+      ]
     },
     {
-      "name": "Weapon 12",
-      "shapes": []
+      "name": "The Cycler",
+      "shapes": [
+        {"name":"Adrenaline Reload","cells":[[1,2],[2,2],[1,1],[0,0]],"color":"#e6194b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Compact Cartridge","cells":[[0,0],[1,0],[2,0]],"color":"#3cb44b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Focused Lenses","cells":[[0,2],[0,1],[0,0]],"color":"#0082c8","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Corrode Siphon","cells":[[0,2],[0,1],[1,1],[1,0]],"color":"#f58231","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Corrosive Plasma","cells":[[0,1],[1,1],[0,0]],"color":"#911eb4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Decay Energy","cells":[[0,1],[1,1],[0,0]],"color":"#46f0f0","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Elemental Discharge","cells":[[1,1],[2,1],[0,0],[1,0]],"color":"#f032e6","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Double Shot","cells":[[2,1],[0,0],[1,0],[2,0]],"color":"#d2f53c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Charged Cartridges","cells":[[0,1],[1,1],[0,0]],"color":"#fabebe","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Energy Convergence","cells":[[0,1],[0,0],[1,0],[2,0]],"color":"#008080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Extralight Frame","cells":[[0,2],[1,2],[1,1],[2,0]],"color":"#e6beff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Infinity Burn","cells":[[1,2],[2,2],[3,2],[2,1],[1,0],[2,0],[3,0]],"color":"#aa6e28","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Momentum Overload","cells":[[1,3],[1,2],[1,1],[0,0]],"color":"#800000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Intense Reaction","cells":[[0,0],[1,0],[2,0],[3,0],[4,0]],"color":"#aaffc3","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Overclocked Firing Mechanism","cells":[[1,2],[0,1],[2,1],[0,0],[1,0]],"color":"#808000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Heated Battery","cells":[[0,1],[1,1],[0,0]],"color":"#ffd8b1","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Shock Recursion","cells":[[0,3],[1,3],[1,2],[1,1],[2,1]],"color":"#000080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Condensed Ejection","cells":[[0,2],[1,2],[2,2],[1,1],[0,0]],"color":"#808080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Equipment Siphon","cells":[[0,2],[0,1],[1,1],[1,0]],"color":"#ffe119","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Precision Fire","cells":[[0,1],[1,1],[1,0]],"color":"#bfef45","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Ricochet","cells":[[0,1],[1,1],[0,0],[1,0]],"color":"#82b1ff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Rocket Burst","cells":[[1,1],[2,1],[0,0],[1,0]],"color":"#ffd700","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Scorching Detonation","cells":[[2,3],[3,3],[2,2],[3,2],[1,1],[2,1],[2,0]],"color":"#90ee90","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Smart Slide","cells":[[2,2],[2,1],[2,0]],"color":"#ff7f50","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Doublestack Cartridge","cells":[[1,1],[0,0],[2,0]],"color":"#87ceeb","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Dump Charge","cells":[[0,1],[1,1],[0,0],[2,0]],"color":"#ff69b4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Toxin Recycling","cells":[[0,3],[0,2],[0,1],[0,0],[1,0]],"color":"#cd5c5c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Violent Ignition","cells":[[1,4],[1,3],[2,3],[1,2],[2,1],[1,0],[2,0]],"color":"#20b2aa","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Cycling Repairs","cells":[[1,3],[0,2],[2,2],[1,1],[2,1],[0,0]],"color":"#b0c4de","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Superheat Reaction","cells":[[1,3],[0,2],[0,1],[1,1]],"color":"#dda0dd","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Mass Acceleration","cells":[[1,1],[0,0],[1,0],[2,0]],"color":"#7fffd4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Charge Shield","cells":[[1,1],[0,0]],"color":"#ffe4e1","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Full Range","cells":[[1,1],[0,0],[1,0],[2,0]],"color":"#6a5acd","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Bigazine","cells":[[0,3],[1,3],[0,2],[1,2],[0,1],[1,1],[0,0],[1,0]],"color":"#2e8b57","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Stability Module","cells":[[1,2],[1,1],[0,0]],"color":"#ff8c00","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Bulging Cartridge","cells":[[0,2],[0,1],[0,0]],"color":"#8fbc8f","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Cyclotron","cells":[[1,2],[0,1],[2,1],[0,0],[1,0],[2,0]],"color":"#1e90ff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Subzero Energy","cells":[[0,2],[1,2],[0,1],[0,0]],"color":"#c71585","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]}
+      ]
     },
     {
-      "name": "Weapon 13",
-      "shapes": []
+      "name": "Trident S2",
+      "shapes": [
+        {"name":"Broadside","cells":[[0,0],[1,0],[2,0],[3,0]],"color":"#e6194b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Energy Condenser","cells":[[1,2],[0,1],[0,0]],"color":"#3cb44b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Gunner's Precision","cells":[[0,1],[1,1],[0,0]],"color":"#0082c8","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Fire Shot","cells":[[1,3],[0,2],[0,1],[0,0]],"color":"#f58231","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Acid Shot","cells":[[0,0],[1,0],[2,0],[3,0]],"color":"#911eb4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Lone Cannoneer","cells":[[0,1],[1,1],[2,1],[1,0]],"color":"#46f0f0","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Discount Marksman","cells":[[0,0],[1,0],[2,0]],"color":"#f032e6","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Fire in the Hold","cells":[[1,2],[2,2],[0,1],[0,0]],"color":"#d2f53c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Compressed Ammunition","cells":[[1,1],[0,0],[2,0]],"color":"#fabebe","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Cargo Hold","cells":[[0,1],[1,1],[0,0]],"color":"#008080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Increased Load","cells":[[0,2],[1,2],[0,1],[1,1],[0,0]],"color":"#e6beff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Squadron","cells":[[1,1],[0,0],[1,0],[2,0]],"color":"#aa6e28","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Ungovernable","cells":[[1,2],[0,1],[1,1],[1,0],[2,0]],"color":"#800000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Corrosive Reaction","cells":[[0,2],[1,2],[2,2],[2,1],[2,0]],"color":"#aaffc3","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Shredify","cells":[[1,2],[0,1],[1,1],[2,1],[0,0],[1,0],[2,0]],"color":"#808000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Bottom Heavy","cells":[[0,1],[0,0],[1,0]],"color":"#ffd8b1","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Plunder","cells":[[0,0],[1,0],[2,0],[3,0]],"color":"#000080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Compatible Ammunition","cells":[[1,1],[2,1],[0,0],[2,0]],"color":"#808080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Heaven's Fury","cells":[[0,2],[1,2],[2,2],[1,1],[1,0]],"color":"#ffe119","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Tread the Line","cells":[[0,1],[0,0]],"color":"#bfef45","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Line er' Up","cells":[[1,2],[0,1],[0,0]],"color":"#82b1ff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Spyglass","cells":[[0,2],[0,1],[0,0]],"color":"#ffd700","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Cross-Deck","cells":[[0,0],[1,0],[2,0]],"color":"#90ee90","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Tailwind","cells":[[0,1],[1,1],[0,0],[1,0]],"color":"#ff7f50","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Bailing Water","cells":[[0,1],[2,1],[0,0],[1,0],[2,0]],"color":"#87ceeb","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Gunpowder Finale","cells":[[1,1],[0,0],[1,0],[2,0]],"color":"#ff69b4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Thrill of the Fight","cells":[[0,2],[1,2],[1,1],[2,1],[0,0]],"color":"#cd5c5c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Top Deck Storage","cells":[[0,1],[1,1],[2,1],[0,0],[1,0],[2,0]],"color":"#20b2aa","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Rot Advantage","cells":[[1,3],[0,2],[0,1],[0,0]],"color":"#b0c4de","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Hornet Hunting","cells":[[0,0],[1,0]],"color":"#dda0dd","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Plasma Arc","cells":[[0,1],[1,1],[2,1],[3,1],[2,0]],"color":"#7fffd4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]}
+      ]
     },
     {
-      "name": "Weapon 14",
-      "shapes": []
+      "name": "A16 Beam Ripper",
+      "shapes": [
+        {"name":"Safety Override","cells":[[1,2],[2,2],[0,1],[0,0]],"color":"#e6194b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Arise","cells":[[0,2],[0,1],[0,0]],"color":"#3cb44b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Inertial Overload","cells":[[0,1],[1,1],[2,0]],"color":"#0082c8","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Running Hot","cells":[[0,1],[1,1],[2,1],[2,0]],"color":"#f58231","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Inverted Spear of Hell","cells":[[0,3],[0,2],[0,1],[0,0]],"color":"#911eb4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Energy Inversion","cells":[[0,1],[1,1],[3,1],[2,0]],"color":"#46f0f0","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Third Law","cells":[[1,2],[3,2],[0,1],[1,1],[2,1],[3,1],[0,0],[2,0]],"color":"#f032e6","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Quick Charge","cells":[[0,1],[1,1],[0,0]],"color":"#d2f53c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Battery Extension","cells":[[0,1],[1,1],[1,0]],"color":"#fabebe","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Straggler's Revenge","cells":[[3,3],[1,2],[2,2],[1,1],[0,0]],"color":"#008080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]}
+      ]
     },
     {
-      "name": "Weapon 15",
-      "shapes": []
+      "name": "G6 Street Sweeper",
+      "shapes": [
+        {"name":"Double Loading","cells":[[0,2],[0,1],[1,1],[0,0]],"color":"#e6194b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"G6 Choke","cells":[[1,2],[0,1],[1,1],[2,1],[1,0]],"color":"#3cb44b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"License to Kill","cells":[[1,1],[2,1],[3,1],[0,0]],"color":"#0082c8","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Acerbic Flush","cells":[[2,1],[0,0],[1,0],[2,0],[3,0]],"color":"#f58231","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Crowd Control","cells":[[0,0],[1,0],[2,0],[3,0]],"color":"#911eb4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Kinetic Absorbers","cells":[[0,1],[1,1],[2,1],[0,0]],"color":"#46f0f0","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Melodramatic Hero","cells":[[0,3],[0,2],[0,1],[0,0]],"color":"#f032e6","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Corn All Around The Cob","cells":[[1,1],[3,1],[0,0],[2,0],[4,0]],"color":"#d2f53c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Driver Update","cells":[[0,1],[0,0],[1,0]],"color":"#fabebe","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Secret Pocket","cells":[[0,2],[0,1],[1,1],[1,0]],"color":"#008080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]}
+      ]
+    },
+    {
+      "name": "Laser Cannon",
+      "shapes": [
+        {"name":"Unruly Crowd","cells":[[0,2],[0,1],[1,1],[0,0]],"color":"#e6194b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Solar Flare","cells":[[1,2],[0,1],[2,1],[0,0],[2,0]],"color":"#3cb44b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Scorched Earth","cells":[[0,1],[1,1],[2,0],[3,0]],"color":"#0082c8","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Formicidae Magnifier","cells":[[0,2],[0,1],[0,0],[1,0]],"color":"#f58231","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Supernova","cells":[[1,2],[0,1],[1,1],[2,1],[0,0],[1,0],[2,0]],"color":"#911eb4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Shared Processing Array","cells":[[2,2],[0,1],[1,1],[2,1],[2,0]],"color":"#46f0f0","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Motion Compensators","cells":[[0,1],[1,1],[1,0]],"color":"#f032e6","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Heat Pump","cells":[[0,0],[1,0],[2,0]],"color":"#d2f53c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Core Dump","cells":[[0,1],[1,1],[0,0],[1,0]],"color":"#fabebe","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Prismatic Sharpeners","cells":[[1,2],[2,2],[0,1],[0,0]],"color":"#008080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]}
+      ]
+    },
+    {
+      "name": "The Last Argument",
+      "shapes": [
+        {"name":"Walk Cycle","cells":[[0,2],[0,1],[1,1],[0,0]],"color":"#e6194b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Fusillade","cells":[[0,3],[1,3],[2,2],[2,1],[2,0]],"color":"#3cb44b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"All the Time in the World","cells":[[0,2],[0,1],[1,1],[0,0]],"color":"#0082c8","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Soul Reaper","cells":[[0,2],[1,2],[1,1],[1,0]],"color":"#f58231","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Gluttonous Vulture","cells":[[1,1],[2,1],[0,0],[1,0],[2,0]],"color":"#911eb4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Crow's Nest","cells":[[1,2],[0,1],[0,0]],"color":"#46f0f0","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Packed Payload","cells":[[0,2],[0,1],[0,0]],"color":"#f032e6","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Decaying Warhead","cells":[[1,1],[2,1],[3,1],[0,0],[2,0]],"color":"#d2f53c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Where Did This Come From","cells":[[0,2],[0,1],[1,1],[0,0]],"color":"#fabebe","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Crafting Table","cells":[[1,2],[0,1],[1,1],[2,1],[1,0]],"color":"#008080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]}
+      ]
+    },
+    {
+      "name": "Caustic Grenade",
+      "shapes": [
+        {"name":"Gas Puddle","cells":[[0,1],[2,1],[0,0],[1,0],[2,0]],"color":"#e6194b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Overcharge","cells":[[0,1],[2,1],[0,0],[1,0],[2,0]],"color":"#3cb44b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Cooling System","cells":[[0,1],[2,1],[0,0],[1,0],[2,0]],"color":"#0082c8","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Heavy Support","cells":[[0,3],[1,3],[0,2],[2,2],[3,2]],"color":"#f58231","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Glub Glub","cells":[[0,2],[1,2],[2,2],[1,1],[0,0],[1,0],[2,0]],"color":"#911eb4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Gas Valves","cells":[[0,2],[1,2],[1,1],[1,0]],"color":"#46f0f0","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Saxonite Coating","cells":[[1,1],[0,0],[1,0],[2,0]],"color":"#f032e6","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Deteriorate","cells":[[2,3],[2,2],[0,1],[1,1],[2,1],[1,0]],"color":"#d2f53c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Vacuum Tube","cells":[[1,2],[0,1],[1,1],[2,1],[0,0],[1,0],[2,0]],"color":"#fabebe","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Connected Systems","cells":[[1,2],[0,1],[1,1],[0,0]],"color":"#008080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Lightspeed Material Transfer","cells":[[1,1],[3,1],[0,0],[2,0]],"color":"#e6beff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Odd Cocktail","cells":[[1,1],[2,1],[0,0],[1,0],[2,0]],"color":"#aa6e28","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Polymer Coating","cells":[[2,1],[0,0],[1,0],[2,0]],"color":"#800000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Greased Mixture","cells":[[0,1],[1,1],[2,1],[0,0],[2,0]],"color":"#aaffc3","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Sloth's Day Out","cells":[[0,1],[1,1],[0,0],[1,0],[2,0]],"color":"#808000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Universal Solvent","cells":[[1,2],[0,1],[1,1],[2,1],[1,0]],"color":"#ffd8b1","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Base Coating","cells":[[1,1],[0,0],[2,0]],"color":"#000080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Overclock","cells":[[0,1],[1,1],[2,1],[0,0],[1,0],[2,0]],"color":"#808080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Defensive Spurt","cells":[[0,2],[1,2],[1,1],[0,0],[1,0]],"color":"#ffe119","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Exothermic Reaction","cells":[[0,3],[1,3],[0,2],[1,2],[0,1]],"color":"#bfef45","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Grenade Belt","cells":[[0,1],[1,1],[2,1],[3,1],[4,1],[2,0]],"color":"#82b1ff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"In For A Penny","cells":[[1,2],[2,2],[0,1],[2,1],[0,0]],"color":"#ffd700","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"In For A Penny, In For A Pound","cells":[[1,2],[2,2],[0,1],[1,1],[2,1],[2,0]],"color":"#90ee90","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]}
+      ]
+    },
+    {
+      "name": "Incendiary Grenade",
+      "shapes": [
+        {"name":"Cluster Bomb","cells":[[0,4],[1,4],[3,4],[4,4],[1,3],[3,3],[2,2],[1,1],[2,1],[3,1]],"color":"#e6194b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Give and Take","cells":[[0,1],[1,1],[2,1],[1,0]],"color":"#3cb44b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Heat Sink","cells":[[1,2],[2,2],[1,1],[0,0],[2,0]],"color":"#0082c8","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Large Ignition","cells":[[1,2],[0,1],[2,1],[3,1],[0,0],[1,0],[2,0]],"color":"#f58231","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Maniac Maneuver","cells":[[0,1],[1,1],[2,1],[3,1],[3,0]],"color":"#911eb4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Heated Charge","cells":[[0,1],[1,1],[1,0]],"color":"#46f0f0","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Restoration Protocol","cells":[[0,1],[1,1],[0,0],[2,0]],"color":"#f032e6","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Volatile Explosives","cells":[[0,2],[0,1],[3,1],[0,0],[1,0],[2,0]],"color":"#d2f53c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Welding Heat","cells":[[0,1],[1,1],[2,1],[3,1],[3,0]],"color":"#fabebe","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Two's Company","cells":[[0,3],[1,3],[0,2],[1,2],[0,1],[1,1],[0,0]],"color":"#008080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Hot Boxing","cells":[[1,3],[1,2],[0,1],[0,0]],"color":"#e6beff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Internal Combustion","cells":[[0,1],[1,1],[2,1],[3,1],[0,0],[1,0]],"color":"#aa6e28","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Impact Cascade","cells":[[1,2],[2,2],[0,1],[1,1],[2,1],[2,0]],"color":"#800000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Gambler's Bargain","cells":[[0,1],[2,1],[0,0],[1,0],[2,0]],"color":"#aaffc3","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Cheap Material","cells":[[0,1],[1,1],[2,1],[0,0],[2,0]],"color":"#808000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Home Brew Combustion","cells":[[1,1],[0,0],[1,0],[2,0]],"color":"#ffd8b1","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Napalm","cells":[[1,2],[0,1],[1,1],[2,1],[1,0]],"color":"#000080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Fire Gel","cells":[[1,1],[0,0],[2,0]],"color":"#808080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Hearth & Home","cells":[[1,2],[0,1],[2,1],[0,0],[1,0],[2,0]],"color":"#ffe119","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Violent Reaction","cells":[[1,3],[0,2],[2,2],[0,1]],"color":"#bfef45","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Grenade Belt","cells":[[0,1],[1,1],[2,1],[3,1],[4,1],[2,0]],"color":"#82b1ff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"In For A Penny","cells":[[1,2],[2,2],[0,1],[2,1],[0,0]],"color":"#ffd700","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"In For A Penny, In For A Pound","cells":[[1,2],[2,2],[0,1],[1,1],[2,1],[2,0]],"color":"#90ee90","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]}
+      ]
+    },
+    {
+      "name": "Photon Disc",
+      "shapes": [
+        {"name":"USB C","cells":[[0,1],[1,1],[0,0]],"color":"#e6194b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Flurry","cells":[[0,3],[0,2],[0,1],[0,0]],"color":"#3cb44b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Enhanced Spooling","cells":[[0,1],[1,1],[2,0]],"color":"#0082c8","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Perfectly Attuned","cells":[[1,2],[0,1],[1,1],[2,1],[1,0]],"color":"#f58231","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Elemental Obsession","cells":[[0,1],[0,0]],"color":"#911eb4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Bullet Time","cells":[[0,1],[1,1],[0,0],[1,0]],"color":"#46f0f0","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Disc Array","cells":[[0,1],[1,1],[2,1],[2,0]],"color":"#f032e6","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Explosive Packing","cells":[[0,1],[1,1],[1,0],[2,0]],"color":"#d2f53c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Photon Lattice","cells":[[1,2],[0,1],[1,1],[0,0],[1,0]],"color":"#fabebe","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Stimulus Package","cells":[[0,2],[1,2],[0,1],[0,0]],"color":"#008080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Reflex Override","cells":[[0,1],[1,1],[0,0]],"color":"#e6beff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Splinter","cells":[[0,1],[1,1],[3,1],[2,0]],"color":"#aa6e28","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Magnetic Shard","cells":[[0,0],[1,0],[2,0]],"color":"#800000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Pocket Grenade (Wait Why is This One Legal?)","cells":[[0,1],[1,1],[2,1],[2,0]],"color":"#aaffc3","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Harmonizer","cells":[[0,2],[0,1],[0,0]],"color":"#808000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Erratic Systems","cells":[[0,1],[1,1],[1,0]],"color":"#ffd8b1","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Reactive Overload","cells":[[0,1],[1,1],[0,0],[1,0]],"color":"#000080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Propulsion Drive","cells":[[1,1],[0,0],[2,0]],"color":"#808080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Linked List","cells":[[0,2],[1,2],[0,1],[1,1],[2,1],[2,0]],"color":"#ffe119","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Grenade Belt","cells":[[0,1],[1,1],[2,1],[3,1],[4,1],[2,0]],"color":"#bfef45","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"In For A Penny","cells":[[1,2],[2,2],[0,1],[2,1],[0,0]],"color":"#82b1ff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"In For A Penny, In For A Pound","cells":[[1,2],[2,2],[0,1],[1,1],[2,1],[2,0]],"color":"#ffd700","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"DiscWorld","cells":[[0,3],[1,3],[2,2],[3,2],[4,1],[5,1]],"color":"#90ee90","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Syzygy","cells":[[0,3],[1,3],[0,2],[1,2],[1,1],[0,0]],"color":"#ff7f50","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Molecular Inversion","cells":[[0,1],[1,1],[2,1],[2,0]],"color":"#87ceeb","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Steel Frame","cells":[[1,1],[0,0],[2,0]],"color":"#ff69b4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]}
+      ]
+    },
+    {
+      "name": "Snowball Grenade",
+      "shapes": [
+        {"name":"Hard Freeze","cells":[[1,1],[0,0],[1,0],[2,0]],"color":"#e6194b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Dolphin Dive","cells":[[0,2],[0,1],[0,0]],"color":"#3cb44b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Polar Pet","cells":[[0,1],[1,1],[2,0]],"color":"#0082c8","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Pocket Blizzard","cells":[[1,2],[2,2],[0,1],[1,1],[2,1],[2,0]],"color":"#f58231","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Cold Call","cells":[[1,2],[0,1],[1,1],[2,1],[1,0]],"color":"#911eb4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Cryogenic Cooling","cells":[[0,1],[1,1],[2,1],[0,0],[2,0]],"color":"#46f0f0","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Ice Armor","cells":[[0,1],[1,1],[0,0],[1,0]],"color":"#f032e6","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Slicing Follow-up","cells":[[0,3],[0,2],[0,1],[0,0]],"color":"#d2f53c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"A Serious Squall","cells":[[1,2],[0,1],[1,1],[1,0],[2,0],[3,0]],"color":"#fabebe","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Grenade Belt","cells":[[0,1],[1,1],[2,1],[3,1],[4,1],[2,0]],"color":"#008080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"In For A Penny","cells":[[1,2],[2,2],[0,1],[2,1],[0,0]],"color":"#e6beff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"In For A Penny, In For A Pound","cells":[[1,2],[2,2],[0,1],[1,1],[2,1],[2,0]],"color":"#aa6e28","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Flash Freeze","cells":[[0,2],[1,2],[2,1],[2,0]],"color":"#800000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Tightly Packed","cells":[[1,2],[0,1],[1,1],[2,1],[2,0]],"color":"#aaffc3","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Slippery Ice","cells":[[0,0],[1,0],[2,0]],"color":"#808000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Cryogenic Oven","cells":[[1,3],[0,2],[2,2],[0,1],[2,1],[0,0],[2,0]],"color":"#ffd8b1","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Slushy","cells":[[0,2],[1,2],[1,1],[2,1],[0,0]],"color":"#000080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Glacial Blast","cells":[[1,2],[0,1],[2,1],[0,0],[1,0],[2,0]],"color":"#808080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Frozen Assets","cells":[[0,2],[1,2],[1,1],[2,0]],"color":"#ffe119","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Hailstorm","cells":[[0,2],[2,2],[0,0],[2,0]],"color":"#bfef45","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Severed Snowman","cells":[[0,0],[1,0],[2,0],[3,0],[4,0]],"color":"#82b1ff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Shardburst","cells":[[0,3],[0,2],[0,1],[0,0]],"color":"#ffd700","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]}
+      ]
+    },
+    {
+      "name": "Voltaic Grenade",
+      "shapes": [
+        {"name":"System Overload","cells":[[0,1],[1,1],[0,0],[2,0]],"color":"#e6194b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Shock Funnel","cells":[[1,2],[0,1],[1,1],[2,1],[0,0],[1,0],[2,0]],"color":"#3cb44b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Illegal Pocket Grenade","cells":[[3,2],[1,1],[2,1],[0,0],[2,0]],"color":"#0082c8","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Stun","cells":[[1,2],[0,1],[1,1],[1,0]],"color":"#f58231","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Fastball","cells":[[1,2],[0,1],[0,0]],"color":"#911eb4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Engorge","cells":[[0,1],[1,1],[2,1],[0,0],[1,0],[2,0]],"color":"#46f0f0","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Launch Charge","cells":[[0,3],[1,3],[0,2],[0,1],[0,0]],"color":"#f032e6","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Live Wire","cells":[[0,2],[1,2],[3,2],[4,2],[1,1],[2,1],[3,1],[0,0],[4,0]],"color":"#d2f53c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Livelier","cells":[[1,1],[2,1],[0,0],[1,0]],"color":"#fabebe","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Thunder Pressure","cells":[[1,1],[2,1],[3,1],[0,0]],"color":"#008080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Insulated Gloves","cells":[[1,1],[0,0],[2,0]],"color":"#e6beff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Static Charge","cells":[[0,0],[1,0],[2,0],[3,0],[4,0]],"color":"#aa6e28","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Cloud Skip","cells":[[1,4],[0,3],[0,2],[0,1],[0,0]],"color":"#800000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Flash Storm","cells":[[2,4],[2,3],[2,2],[2,1],[0,0],[1,0],[2,0]],"color":"#aaffc3","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Higher Voltage","cells":[[1,2],[0,1],[1,1],[2,1],[1,0]],"color":"#808000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Electromagnet","cells":[[1,2],[0,1],[1,1],[0,0]],"color":"#ffd8b1","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Phase Housing","cells":[[0,2],[0,1],[0,0]],"color":"#000080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Emergency Evac","cells":[[0,1],[1,1],[1,0],[2,0]],"color":"#808080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Excited Plasma","cells":[[0,1],[1,1],[2,1],[1,0]],"color":"#ffe119","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Marathon","cells":[[1,2],[0,1],[0,0],[1,0]],"color":"#bfef45","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Grenade Belt","cells":[[0,1],[1,1],[2,1],[3,1],[4,1],[2,0]],"color":"#82b1ff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"In For A Penny","cells":[[1,2],[2,2],[0,1],[2,1],[0,0]],"color":"#ffd700","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"In For A Penny, In For A Pound","cells":[[1,2],[2,2],[0,1],[1,1],[2,1],[2,0]],"color":"#90ee90","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]}
+      ]
+    },
+    {
+      "name": "Bruiser",
+      "shapes": [
+        {"name":"Killcode","cells":[[0,2],[0,1],[0,0]],"color":"#e6194b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Lightning Dive","cells":[[0,1],[1,1],[2,1],[0,0],[2,0]],"color":"#3cb44b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Dive Interrupt","cells":[[0,2],[0,1],[0,0]],"color":"#0082c8","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Get Off Me","cells":[[0,1],[1,1],[0,0],[1,0]],"color":"#f58231","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Hold the Line","cells":[[1,2],[2,2],[3,2],[0,1],[4,1]],"color":"#911eb4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Striking Distance","cells":[[0,1],[1,1],[0,0],[1,0]],"color":"#46f0f0","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Splash Zone","cells":[[0,0],[1,0],[2,0]],"color":"#f032e6","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"With Me","cells":[[0,1],[1,1],[1,0]],"color":"#d2f53c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"With You","cells":[[0,0]],"color":"#fabebe","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Force Redistribution","cells":[[0,1],[0,0],[1,0]],"color":"#008080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Blast Chamber","cells":[[1,1],[1,0]],"color":"#e6beff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Backboost","cells":[[1,2],[2,2],[0,1],[0,0]],"color":"#aa6e28","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Improved Refueling","cells":[[0,2],[1,2],[1,1],[1,0]],"color":"#800000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Bruise Protection","cells":[[1,1],[2,1],[0,0],[1,0]],"color":"#aaffc3","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Thermal Paste","cells":[[0,1],[1,1],[0,0]],"color":"#808000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Liquid Cooling","cells":[[0,1],[1,1],[0,0]],"color":"#ffd8b1","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Comet Splash","cells":[[0,0],[1,0],[2,0],[3,0]],"color":"#000080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Nose Bounce","cells":[[1,3],[2,3],[0,2],[0,1],[0,0]],"color":"#808080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Modular Construction","cells":[[0,2],[1,2],[2,2],[0,1],[1,1],[2,1],[0,0],[1,0],[2,0]],"color":"#ffe119","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Domed","cells":[[0,1],[1,1],[0,0]],"color":"#bfef45","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Hard-Light Coating","cells":[[0,1],[1,1],[0,0]],"color":"#82b1ff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Knee-Dive","cells":[[0,1],[0,0],[1,0]],"color":"#ffd700","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"To Dust","cells":[[1,2],[2,2],[1,1],[0,0]],"color":"#90ee90","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Hard-Light Prison","cells":[[0,2],[1,2],[2,2],[3,2],[0,1],[3,1],[0,0],[3,0]],"color":"#ff7f50","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Force Projection","cells":[[0,1],[0,0],[1,0]],"color":"#87ceeb","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Sophisticated Task Manager","cells":[[0,2],[0,1],[0,0]],"color":"#ff69b4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Frog Legs","cells":[[1,1],[2,1],[0,0]],"color":"#cd5c5c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"One For All","cells":[[1,1],[0,0],[1,0]],"color":"#20b2aa","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Springboard","cells":[[1,1],[0,0],[2,0]],"color":"#b0c4de","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Launch Reserves","cells":[[1,1],[2,1],[0,0],[2,0]],"color":"#dda0dd","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"For Good Measure","cells":[[0,3],[0,2],[0,1],[1,1],[0,0],[1,0],[2,0]],"color":"#7fffd4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Unconditional Protector","cells":[[1,2],[0,1],[1,1],[2,1],[0,0]],"color":"#ffe4e1","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Optical Attraction","cells":[[1,1],[0,0],[1,0],[2,0]],"color":"#6a5acd","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]}
+      ]
+    },
+    {
+      "name": "Glider",
+      "shapes": [
+        {"name":"Lateral Thrusters","cells":[[0,0],[1,0],[2,0],[3,0]],"color":"#e6194b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Biofuel","cells":[[1,2],[0,1],[1,1],[2,1],[3,1],[2,0]],"color":"#3cb44b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Elemental Tips","cells":[[1,1],[2,1],[3,1],[0,0],[4,0]],"color":"#0082c8","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Efficient Storage","cells":[[0,0],[1,0],[2,0]],"color":"#f58231","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Proprietary Packing Algorithm","cells":[[0,1],[1,1],[2,1],[0,0],[1,0],[2,0]],"color":"#911eb4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Quickfire","cells":[[0,2],[1,2],[1,1],[2,1],[0,0]],"color":"#46f0f0","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Battery Siphon","cells":[[0,1],[1,1],[0,0]],"color":"#f032e6","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"High-Velocity Targeting","cells":[[0,1],[1,1],[2,1],[0,0]],"color":"#d2f53c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Clearing Charge","cells":[[1,2],[0,1],[1,1],[2,1],[1,0]],"color":"#fabebe","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Panic Systems","cells":[[1,3],[1,2],[1,1],[0,0],[2,0]],"color":"#008080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Point Detonators","cells":[[1,1],[0,0],[1,0],[2,0]],"color":"#e6beff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Reserve Material","cells":[[0,3],[0,2],[0,1],[1,1],[0,0],[1,0]],"color":"#aa6e28","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Heat Exchange","cells":[[0,3],[1,3],[1,2],[0,1],[2,1],[0,0],[2,0]],"color":"#800000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Fuel Reserves","cells":[[0,1],[0,0],[1,0]],"color":"#aaffc3","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Energy Injection","cells":[[0,1],[0,0],[1,0]],"color":"#808000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Charge Rerouting","cells":[[0,1],[1,1],[0,0],[2,0]],"color":"#ffd8b1","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"M.I.R.V.","cells":[[0,3],[2,3],[4,3],[0,2],[1,2],[2,2],[3,2],[4,2],[2,1],[2,0]],"color":"#000080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"M.I.R.V. (alternate 1)","cells":[[0,3],[4,3],[0,2],[1,2],[2,2],[3,2],[4,2],[2,1],[2,0]],"color":"#808080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Kernel Rerouter","cells":[[1,2],[0,1],[1,1],[0,0]],"color":"#ffe119","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Knee Slide","cells":[[0,1],[1,1],[2,0],[3,0]],"color":"#bfef45","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Hover Precision","cells":[[0,2],[0,1],[0,0]],"color":"#82b1ff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Fuel Injection","cells":[[1,1],[0,0]],"color":"#ffd700","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Rearm Mechanism","cells":[[0,1],[1,1],[1,0]],"color":"#90ee90","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Attrition Supply","cells":[[0,1],[1,1],[2,1],[2,0],[3,0]],"color":"#ff7f50","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Nanite Breeding","cells":[[1,1],[0,0],[1,0]],"color":"#87ceeb","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Pocket Rocket","cells":[[0,1],[1,1],[3,1],[2,0]],"color":"#ff69b4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Star Fuel","cells":[[1,2],[0,1],[2,1],[3,1],[0,0],[1,0],[2,0]],"color":"#cd5c5c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Streamlined","cells":[[0,1],[1,1],[2,0]],"color":"#20b2aa","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Weight Reduction","cells":[[1,1],[2,1],[3,1],[0,0]],"color":"#b0c4de","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"From Down Town","cells":[[0,2],[0,1],[0,0]],"color":"#dda0dd","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Nanite Return","cells":[[0,2],[1,2],[2,2],[1,1],[2,0]],"color":"#7fffd4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Thermal Vent Override","cells":[[0,1],[1,1],[0,0],[1,0]],"color":"#ffe4e1","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Course Correction","cells":[[1,1],[0,0],[2,0]],"color":"#6a5acd","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Eye on You","cells":[[0,2],[1,2],[0,1],[2,1],[0,0]],"color":"#2e8b57","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]}
+      ]
+    },
+    {
+      "name": "Mycologist",
+      "shapes": [
+        {"name":"Catapult","cells":[[0,1],[1,1],[2,0],[3,0]],"color":"#e6194b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Spore Release","cells":[[1,2],[0,1],[1,1],[1,0]],"color":"#3cb44b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Mycelial Network","cells":[[0,1],[1,1],[2,1],[2,0]],"color":"#0082c8","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Engineered Infection","cells":[[1,1],[0,0],[1,0],[2,0]],"color":"#f58231","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Mutualistic Locomotion","cells":[[0,1],[1,1],[0,0]],"color":"#911eb4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Thorny","cells":[[0,1],[0,0],[1,0]],"color":"#46f0f0","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Exotic Flora","cells":[[0,1],[1,1],[0,0],[1,0]],"color":"#f032e6","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Mycelial Battery","cells":[[0,1],[1,1],[1,0],[2,0]],"color":"#d2f53c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Mushroom Cap","cells":[[0,0],[1,0],[2,0]],"color":"#fabebe","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Branches","cells":[[0,1],[1,1],[0,0],[1,0]],"color":"#008080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Chemical Reaction","cells":[[0,1],[1,1],[1,0],[2,0]],"color":"#e6beff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Mycorrhizal Rush","cells":[[0,2],[0,1],[0,0],[1,0]],"color":"#aa6e28","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Organic Motility","cells":[[0,1],[1,1],[2,0],[3,0]],"color":"#800000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Decay Infusion","cells":[[0,1],[1,1],[2,1],[0,0],[1,0]],"color":"#aaffc3","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Angry Outburst","cells":[[3,2],[1,1],[2,1],[4,1],[0,0]],"color":"#808000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Rapid Cultivation","cells":[[0,2],[0,1],[0,0]],"color":"#ffd8b1","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Growth Hormones","cells":[[0,2],[1,2],[0,1],[1,1],[2,0]],"color":"#000080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Boresight","cells":[[0,2],[1,2],[0,1],[1,1],[1,0]],"color":"#808080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Sporadic Sprouting","cells":[[0,4],[0,3],[0,2],[0,1],[1,1],[0,0]],"color":"#ffe119","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Lucky Harvest","cells":[[1,2],[0,1],[1,1],[2,1],[1,0],[2,0]],"color":"#bfef45","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Brisk Hypochondriac","cells":[[0,0],[1,0],[2,0],[3,0]],"color":"#82b1ff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Organic Pressure","cells":[[1,2],[0,1],[0,0]],"color":"#ffd700","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Backblast","cells":[[1,2],[2,2],[0,1],[1,1],[0,0]],"color":"#90ee90","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Eye of the Storm","cells":[[1,1],[2,1],[0,0],[1,0],[2,0]],"color":"#ff7f50","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Adrenaline Cultivation","cells":[[0,2],[0,1],[1,1],[2,0]],"color":"#87ceeb","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Bioelectrical Connections","cells":[[0,1],[1,1],[1,0]],"color":"#ff69b4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Growth Spurt","cells":[[0,2],[0,1],[0,0]],"color":"#cd5c5c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Space Elevator","cells":[[0,3],[0,2],[0,1],[0,0]],"color":"#20b2aa","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Soybean Hull Paste","cells":[[0,0],[1,0],[2,0]],"color":"#b0c4de","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Structural Support","cells":[[0,2],[0,1],[1,1],[0,0]],"color":"#dda0dd","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"I'll Take That","cells":[[0,1],[1,1],[2,1],[1,0]],"color":"#7fffd4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Peaceful Resolution","cells":[[0,0],[1,0]],"color":"#ffe4e1","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Cryogenic Skewer","cells":[[0,1],[1,1],[0,0],[1,0],[2,0]],"color":"#6a5acd","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Kaleidoscopic Retort","cells":[[1,1],[0,0],[2,0]],"color":"#2e8b57","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]}
+      ]
+    },
+    {
+      "name": "Scrapper",
+      "shapes": [
+        {"name":"Deliberate Mistake","cells":[[0,1],[1,1],[2,1],[2,0]],"color":"#e6194b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Burst Release","cells":[[0,2],[1,2],[2,2],[0,1],[2,1],[2,0]],"color":"#3cb44b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Elemental Overheat","cells":[[0,0],[1,0],[2,0]],"color":"#0082c8","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Multithread","cells":[[1,2],[2,2],[0,1],[0,0]],"color":"#f58231","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Scrap Funnel","cells":[[1,2],[0,1],[1,1],[2,1]],"color":"#911eb4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Solar Panel","cells":[[1,2],[0,1],[1,1],[0,0]],"color":"#46f0f0","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Fuel Rations","cells":[[0,0],[1,0]],"color":"#f032e6","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"On The Go","cells":[[0,2],[0,1],[0,0]],"color":"#d2f53c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Wrecking Ball","cells":[[1,2],[0,1],[2,1],[0,0]],"color":"#fabebe","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Tether Battery","cells":[[0,2],[0,1],[0,0]],"color":"#008080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Spare Cable","cells":[[0,3],[1,3],[1,2],[1,1],[0,0]],"color":"#e6beff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Parallel Wiring","cells":[[1,1],[0,0]],"color":"#aa6e28","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Ideal Conditions","cells":[[0,1],[1,1],[0,0],[1,0]],"color":"#800000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Wireless Extenders","cells":[[1,1],[2,1],[0,0]],"color":"#aaffc3","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Upset Stomach","cells":[[0,0],[1,0]],"color":"#808000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Upside Down","cells":[[0,5],[0,4],[0,3],[0,2],[0,1],[0,0]],"color":"#ffd8b1","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Saxonite Power Cell","cells":[[1,1],[0,0],[2,0],[3,0]],"color":"#000080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Impulse Vault","cells":[[0,2],[1,2],[1,1],[1,0]],"color":"#808080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Stolen Nanites","cells":[[0,1],[1,1],[2,1],[1,0]],"color":"#ffe119","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Feedback Relay","cells":[[0,1],[1,1],[1,0]],"color":"#bfef45","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Fulmination Core","cells":[[0,1],[1,1],[2,1],[1,0]],"color":"#82b1ff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Frantic Mechanism","cells":[[1,2],[2,2],[0,1],[1,1],[2,1],[0,0]],"color":"#ffd700","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Coil Springs","cells":[[0,3],[1,3],[0,2],[0,1],[0,0]],"color":"#90ee90","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Fueling Station","cells":[[2,2],[1,1],[2,1],[0,0]],"color":"#ff7f50","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Jungle Jim","cells":[[0,4],[1,4],[2,4],[1,3],[1,2],[1,1]],"color":"#87ceeb","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Cooling Vents","cells":[[0,2],[0,1],[0,0]],"color":"#ff69b4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Pressure Increase","cells":[[0,2],[0,1],[0,0]],"color":"#cd5c5c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Aft Thrusters","cells":[[1,1],[3,1],[0,0],[2,0]],"color":"#20b2aa","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Beehive!","cells":[[1,1],[0,0],[2,0],[3,0]],"color":"#b0c4de","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Stream Jets","cells":[[2,2],[1,1],[2,1],[3,1]],"color":"#dda0dd","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Recycled Fuel","cells":[[0,2],[0,1],[0,0]],"color":"#7fffd4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Dynamite Deployment","cells":[[0,1],[1,1],[0,0]],"color":"#ffe4e1","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Eye in the Sky","cells":[[1,2],[0,1],[1,1],[0,0]],"color":"#6a5acd","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]}
+      ]
+    },
+    {
+      "name": "Wrangler",
+      "shapes": [
+        {"name":"Deadeye","cells":[[0,2],[0,1],[0,0]],"color":"#e6194b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Landing Roll","cells":[[1,2],[0,1],[2,1],[2,0]],"color":"#3cb44b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Tuck'n'Roll","cells":[[0,2],[1,2],[2,2],[2,1],[2,0]],"color":"#0082c8","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Dust Kick","cells":[[0,2],[1,2],[2,2],[2,1],[2,0]],"color":"#f58231","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Tumbleweed","cells":[[0,1],[1,1],[1,0]],"color":"#911eb4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"One-Liner","cells":[[0,2],[1,2],[2,2],[2,1],[2,0]],"color":"#46f0f0","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Second Wind","cells":[[0,2],[1,2],[1,1],[2,1],[0,0]],"color":"#f032e6","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Gust","cells":[[1,1],[2,1],[3,1],[0,0]],"color":"#d2f53c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Rocket Jump","cells":[[0,1],[0,0]],"color":"#fabebe","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Hornet Interference","cells":[[1,1],[0,0]],"color":"#008080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Double Dash","cells":[[1,3],[0,2],[1,2],[2,2],[1,1],[1,0]],"color":"#e6beff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Quick Knot","cells":[[0,1],[1,1],[0,0],[1,0]],"color":"#aa6e28","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Double Lasso","cells":[[0,1],[1,1],[2,1],[0,0],[2,0]],"color":"#800000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Dash Immunity","cells":[[1,1],[2,1],[3,1],[0,0]],"color":"#aaffc3","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Charge Thief","cells":[[1,2],[1,1],[1,0]],"color":"#808000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Loose Rope","cells":[[0,0],[1,0],[2,0]],"color":"#ffd8b1","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Powder Player","cells":[[1,2],[0,1],[1,1],[2,1],[1,0]],"color":"#000080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Dynamite on a String","cells":[[1,2],[1,1],[0,0],[1,0],[2,0]],"color":"#808080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Ammo Continuity","cells":[[1,2],[1,1],[0,0]],"color":"#ffe119","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Hometown Hero","cells":[[1,1],[0,0],[2,0]],"color":"#bfef45","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Momentum Transfer","cells":[[0,2],[0,1],[1,1],[0,0]],"color":"#82b1ff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Unchained","cells":[[3,1],[0,0],[1,0],[2,0]],"color":"#ffd700","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Pseudo Science","cells":[[1,2],[2,2],[0,1],[0,0],[1,0]],"color":"#90ee90","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"The Ole One-Two","cells":[[1,1],[0,0],[1,0],[2,0]],"color":"#ff7f50","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Extra Rope","cells":[[1,1],[0,0],[2,0]],"color":"#87ceeb","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Yank em!","cells":[[0,1],[1,1],[0,0]],"color":"#ff69b4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Leap the Gap","cells":[[0,2],[0,1],[0,0]],"color":"#cd5c5c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Hold Onto Your Hats","cells":[[0,0],[1,0],[2,0],[3,0]],"color":"#20b2aa","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Slingshot","cells":[[0,3],[0,2],[0,1],[0,0]],"color":"#b0c4de","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Through Hell","cells":[[1,1],[3,1],[0,0],[1,0],[2,0],[3,0]],"color":"#dda0dd","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Blood, Sweat, Tears","cells":[[0,2],[1,2],[2,2],[0,1]],"color":"#7fffd4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Handspring","cells":[[0,4],[1,4],[1,3],[1,2],[1,1],[1,0]],"color":"#ffe4e1","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Eyes Up Here","cells":[[0,3],[0,2],[0,1],[0,0]],"color":"#6a5acd","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Switcheroo","cells":[[0,5],[1,5],[0,4],[5,1],[5,0],[6,0]],"color":"#2e8b57","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]}
+      ]
+    },
+    {
+      "name": "Broken Frame",
+      "shapes": [
+        {"name":"Weapon Module 1A7B","cells":[[0,2],[1,2],[2,2],[0,1],[0,0]],"color":"#e6194b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Weapon Module 88B4","cells":[[1,2],[0,1],[2,1],[2,0]],"color":"#3cb44b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Weapon Module 2A30","cells":[[1,1],[0,0],[2,0]],"color":"#0082c8","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Weapon Module 89J2","cells":[[1,1],[0,0]],"color":"#f58231","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]}
+      ]
+    },
+    {
+      "name": "Common / Player",
+      "shapes": [
+        {"name":"Grenade Recycling","cells":[[1,2],[0,1],[2,1],[0,0]],"color":"#e6194b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Punch Punch","cells":[[1,1],[2,1],[3,1],[0,0]],"color":"#3cb44b","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Core Repurposing","cells":[[1,2],[0,1],[2,1],[0,0],[1,0],[2,0]],"color":"#0082c8","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Scrap Repurposing","cells":[[1,2],[0,1],[2,1],[0,0],[1,0]],"color":"#f58231","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Brittle Battery","cells":[[0,1],[1,1],[0,0],[2,0]],"color":"#911eb4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Boost Buffer","cells":[[0,2],[0,1],[0,0],[1,0]],"color":"#46f0f0","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Repair Siphon","cells":[[0,1],[1,1],[0,0]],"color":"#f032e6","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Fire Resistance","cells":[[0,1],[1,1],[0,0],[1,0]],"color":"#d2f53c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Shock Resistance","cells":[[0,1],[1,1],[0,0],[1,0]],"color":"#fabebe","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Acid Resistance","cells":[[0,1],[1,1],[0,0],[1,0]],"color":"#008080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Fire Affinity","cells":[[0,1],[1,1],[2,0]],"color":"#e6beff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Shock Affinity","cells":[[0,1],[1,1],[2,0]],"color":"#aa6e28","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Acid Affinity","cells":[[0,1],[1,1],[2,0]],"color":"#800000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Focus Prism","cells":[[0,2],[1,2],[2,2],[0,1],[1,1],[2,1]],"color":"#aaffc3","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Surge Protector","cells":[[0,2],[1,2],[1,1],[1,0]],"color":"#808000","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Ammo Processor","cells":[[0,1],[1,1],[0,0],[1,0]],"color":"#ffd8b1","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Slide Deflector","cells":[[0,1],[1,1],[2,1],[3,1],[4,0]],"color":"#000080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Magboots","cells":[[0,2],[1,2],[0,1],[0,0]],"color":"#808080","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Blink","cells":[[0,0],[1,0],[2,0],[3,0],[4,0]],"color":"#ffe119","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Kinetic Effect","cells":[[1,2],[1,1],[2,1],[0,0]],"color":"#bfef45","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Elemental Health","cells":[[1,2],[1,1],[2,1],[0,0]],"color":"#82b1ff","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Elemental Regeneration","cells":[[0,2],[1,2],[2,2],[1,1],[0,0],[2,0]],"color":"#ffd700","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Reinforced Plating","cells":[[1,1],[0,0],[1,0],[2,0]],"color":"#90ee90","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Inertial Conductors","cells":[[1,2],[0,1],[1,1],[2,1],[1,0]],"color":"#ff7f50","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Elemental Cocktail","cells":[[1,2],[2,2],[3,2],[1,1],[2,1],[0,0]],"color":"#87ceeb","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Polished Chassis","cells":[[0,0],[1,0],[2,0],[3,0]],"color":"#ff69b4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Slide Buffer","cells":[[0,1],[1,1],[0,0]],"color":"#cd5c5c","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Frantic Greed","cells":[[1,2],[2,2],[2,1]],"color":"#20b2aa","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Software Assisted Slide","cells":[[0,1],[1,1],[3,1],[2,0]],"color":"#b0c4de","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Third Arm","cells":[[1,2],[0,1],[1,1],[2,1]],"color":"#dda0dd","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Structural Survey","cells":[[0,1],[1,1],[0,0]],"color":"#7fffd4","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Office Birthday","cells":[[0,0]],"color":"#ffe4e1","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Brain Freeze","cells":[[1,1],[0,0],[1,0],[2,0]],"color":"#6a5acd","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Permafrost Wave","cells":[[0,1],[1,1],[0,0],[2,0]],"color":"#2e8b57","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Splinter Virus","cells":[[2,2],[0,1],[1,1],[2,1],[0,0]],"color":"#ff8c00","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]},
+        {"name":"Ice Skates","cells":[[0,1],[1,1],[3,1],[2,0]],"color":"#8fbc8f","prism":false,"adjacentTo":null,"restrictionMode":"none","forbiddenCells":[]}
+      ]
+    },
+    {
+      "name": "Common / Grid Expansion",
+      "shapes": [
+        {"name":"Boundary Incursion (bottom row)","cells":[[0,0]],"color":"#e6194b","prism":false,"adjacentTo":null,"restrictionMode":"bottom","forbiddenCells":[]}
+      ]
     }
   ]
 }
