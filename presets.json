@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "presets": [
+    {
+      "name": "Weapon 1",
+      "shapes": []
+    },
+    {
+      "name": "Weapon 2",
+      "shapes": []
+    },
+    {
+      "name": "Weapon 3",
+      "shapes": []
+    },
+    {
+      "name": "Weapon 4",
+      "shapes": []
+    },
+    {
+      "name": "Weapon 5",
+      "shapes": []
+    },
+    {
+      "name": "Weapon 6",
+      "shapes": []
+    },
+    {
+      "name": "Weapon 7",
+      "shapes": []
+    },
+    {
+      "name": "Weapon 8",
+      "shapes": []
+    },
+    {
+      "name": "Weapon 9",
+      "shapes": []
+    },
+    {
+      "name": "Weapon 10",
+      "shapes": []
+    },
+    {
+      "name": "Weapon 11",
+      "shapes": []
+    },
+    {
+      "name": "Weapon 12",
+      "shapes": []
+    },
+    {
+      "name": "Weapon 13",
+      "shapes": []
+    },
+    {
+      "name": "Weapon 14",
+      "shapes": []
+    },
+    {
+      "name": "Weapon 15",
+      "shapes": []
+    }
+  ]
+}
