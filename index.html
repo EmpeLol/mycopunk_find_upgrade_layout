@@ -66,7 +66,7 @@
   /* Card layout: 3 rows (top/mid/bottom) */
   .shapeItem {
     display: grid;
-    grid-template-rows: auto auto auto; /* top, middle, bottom */
+    grid-template-rows: auto auto auto auto; /* top, middle, bottom, restriction */
     grid-template-columns: 1fr;
     gap: 6px;
     padding: 8px; border: 1px solid #eee; border-radius: 10px;
@@ -109,6 +109,13 @@
   .adjRow .check { margin-right: auto; }
   .adjRow input[type="number"] { width: 64px; padding:6px 8px; border:1px solid #ccc; border-radius:8px; }
   .indexBadge { font-weight:600; }
+  .restrictionRow { display:flex; flex-wrap:wrap; align-items:center; gap:6px; }
+  .restrictionRow select { min-width:0; flex:1; padding:6px; border:1px solid #ccc; border-radius:8px; background:white; }
+  #restrictionTools { display:flex; align-items:center; flex-wrap:wrap; gap:8px; flex-basis:100%; padding:8px; background:#fff1f1; border:1px solid #e4a3a3; border-radius:8px; }
+  #restrictionTools[hidden] { display:none; }
+  #restrictionStatus { flex:1; min-width:180px; }
+  #board.restrictionEditing { cursor:crosshair; outline:2px solid #d34b4b; }
+  aside[inert] { opacity:.55; }
 </style>
 </head>
 <body>
@@ -137,6 +144,12 @@
       <button id="btnPrev" disabled>◀</button>
       <span id="solInfo" class="pill hint">0 / 0</span>
       <button id="btnNext" disabled>▶</button>
+    </div>
+    <div id="restrictionTools" hidden>
+      <span id="restrictionStatus" class="hint" role="status"></span>
+      <button id="btnRestrictionClear">Clear forbidden cells</button>
+      <button id="btnRestrictionCancel">Cancel</button>
+      <button id="btnRestrictionDone">Done</button>
     </div>
   </header>
 
@@ -355,7 +368,7 @@ class HexBoard {
     return [draw_x, draw_y];
   }
 
-  draw() {
+  draw(forbidden = null) {
     const ctx = this.ctx;
     ctx.clearRect(0,0,this.canvas.width,this.canvas.height);
     this.hexCenters.clear();
@@ -365,8 +378,20 @@ class HexBoard {
 
     for (const [x,y] of this.cells) {
       const [cx,cy] = this.cell_center(x,y);
-      const color = this.filled.get(toKey(x,y)) || "white";
+      const blocked = forbidden !== null && forbidden.has(toKey(x,y));
+      const color = forbidden === null ? (this.filled.get(toKey(x,y)) || "white") : (blocked ? "#ef9b9b" : "white");
       drawHex(ctx, cx, cy, this.radius, color, null, 0.8);
+      if (blocked) {
+        ctx.save();
+        ctx.strokeStyle = "#a52626";
+        ctx.lineWidth = 3;
+        const d = this.radius * 0.24;
+        ctx.beginPath();
+        ctx.moveTo(cx-d, cy-d); ctx.lineTo(cx+d, cy+d);
+        ctx.moveTo(cx+d, cy-d); ctx.lineTo(cx-d, cy+d);
+        ctx.stroke();
+        ctx.restore();
+      }
       this.hexCenters.set(toKey(x,y), [cx,cy]);
     }
   }
@@ -384,14 +409,19 @@ class HexBoard {
     delete overlay.dataset.active;
   }
 
-  toggle_cell(mouseX, mouseY) {
+  cell_at(mouseX, mouseY) {
     let chosen = null, bestD2 = Infinity;
     for (const [k,[cx,cy]] of this.hexCenters.entries()) {
       const dx = mouseX - cx, dy = mouseY - cy;
       const d2 = dx*dx + dy*dy;
       if (d2 < this.radius*this.radius && d2 < bestD2) { bestD2 = d2; chosen = k; }
     }
-    if (!chosen) return false;
+    return chosen;
+  }
+
+  toggle_cell(mouseX, mouseY) {
+    const chosen = this.cell_at(mouseX, mouseY);
+    if (chosen === null) return false;
     if (this.filled.has(chosen)) this.filled.delete(chosen);
     else this.filled.set(chosen, "black");
     return true;
@@ -410,6 +440,8 @@ class Shape {
     this.pivot = get_pivot(this.cells) || [0,0];
     this.prism = false;          // whether this shape must be adjacent to other prisms
     this.adjacentTo = null;      // index (0-based) of the shape it must touch; null = disabled
+    this.restrictionMode = "none"; // none | bottom | custom
+    this.forbiddenCells = new Set(); // board coordinates, (0,0) at bottom-left
   }
 
   drawToCanvas(canvas) {
@@ -516,6 +548,14 @@ class App {
     document.getElementById('btnPrev').addEventListener('click', () => this.showPrevSolution());
     document.getElementById('btnNext').addEventListener('click', () => this.showNextSolution());
     document.getElementById('btnRemoveAll').addEventListener('click', () => this.remove_all_shapes());
+    document.getElementById('btnRestrictionClear').addEventListener('click', () => {
+      if (this.restrictionEdit) {
+        this.restrictionEdit.cells.clear();
+        this.drawRestrictionEditor();
+      }
+    });
+    document.getElementById('btnRestrictionCancel').addEventListener('click', () => this.finishRestrictionEdit(false));
+    document.getElementById('btnRestrictionDone').addEventListener('click', () => this.finishRestrictionEdit(true));
 
     // size controls (auto-apply on input/change)
     this.inpW = document.getElementById('inpW');
@@ -536,6 +576,15 @@ class App {
       const x = (ev.clientX - rect.left) * scaleX;
       const y = (ev.clientY - rect.top)  * scaleY;
 
+      if (this.restrictionEdit) {
+        const cell = this.board.cell_at(x, y);
+        if (cell !== null) {
+          const cells = this.restrictionEdit.cells;
+          if (cells.has(cell)) cells.delete(cell); else cells.add(cell);
+          this.drawRestrictionEditor();
+        }
+        return;
+      }
       if (this.board.toggle_cell(x, y)) this.redraw();
     });
 
@@ -553,7 +602,11 @@ class App {
 
     // Add shape with plain Enter (unless focused in size inputs)
     window.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter' && !e.ctrlKey && !e.metaKey) {
+      if (this.restrictionEdit) {
+        if (e.key === 'Escape') { e.preventDefault(); this.finishRestrictionEdit(false); }
+        return;
+      }
+      if (e.key === 'Enter' && !e.ctrlKey && !e.metaKey && !['SELECT','BUTTON'].includes(e.target?.tagName)) {
         const t = e.target;
         if (t !== this.inpW && t !== this.inpH) { e.preventDefault(); this.add_shape(); }
       }
@@ -561,6 +614,8 @@ class App {
 
     // State
     this.shapes = [];
+    this.restrictionEdit = null;
+    this.searchVersion = 0;
     this.color_index = 0;
 
     this.current_shape_coords = [];
@@ -577,6 +632,8 @@ class App {
   }
 
   applySize() {
+    if (this.restrictionEdit) return;
+    this.searchVersion++;
     const W = Math.max(1, Math.min(50, Number(this.inpW.value) || 1));
     const H = Math.max(1, Math.min(50, Number(this.inpH.value) || 1));
     this.inpW.value = String(W);
@@ -661,6 +718,63 @@ class App {
     this.current_shape_coords = [];
     this.board.hideMessage();
     this.solutionMasks = []; this.solutionIndex = 0; this.decodeHelpers = null; this.updateSolutionControls();
+    this.redraw();
+  }
+
+  invalidateRestrictionSolutions() {
+    this.searchVersion++;
+    if (this.solutionMasks.length) this.board.clear_all();
+    this.solutionMasks = [];
+    this.solutionIndex = 0;
+    this.decodeHelpers = null;
+    this.board.hideMessage();
+    this.updateSolutionControls();
+  }
+
+  beginRestrictionEdit(shape) {
+    if (this.restrictionEdit) return;
+    this.searchVersion++;
+    this.board.hideMessage();
+    this.restrictionEdit = { shape, cells: new Set(shape.forbiddenCells) };
+    this.setRestrictionEditorActive(true);
+    this.drawRestrictionEditor();
+  }
+
+  setRestrictionEditorActive(active) {
+    document.getElementById('restrictionTools').hidden = !active;
+    document.querySelector('aside').inert = active;
+    this.canvas.classList.toggle('restrictionEditing', active);
+    for (const id of ['btnAdd','btnSolve','btnClear','inpW','inpH','maxSol','disableRotation']) {
+      document.getElementById(id).disabled = active;
+    }
+    this.updateSolutionControls();
+  }
+
+  drawRestrictionEditor() {
+    if (!this.restrictionEdit) return;
+    const { shape, cells } = this.restrictionEdit;
+    this.board.draw(cells);
+    document.getElementById('restrictionStatus').textContent =
+      'Shape #' + this.shapes.indexOf(shape) + ': click cells to forbid or allow placement (' +
+      this.activeForbiddenCount(cells) + ' forbidden).';
+  }
+
+  activeForbiddenCount(cells) {
+    let count = 0;
+    for (const [x,y] of this.board.cells) if (cells.has(toKey(x,y))) count++;
+    return count;
+  }
+
+  finishRestrictionEdit(save) {
+    if (!this.restrictionEdit) return;
+    const { shape, cells } = this.restrictionEdit;
+    this.restrictionEdit = null;
+    if (save) {
+      shape.forbiddenCells = cells;
+      shape.restrictionMode = 'custom';
+      this.invalidateRestrictionSolutions();
+    }
+    this.setRestrictionEditorActive(false);
     this.redraw();
   }
 
@@ -763,10 +877,47 @@ class App {
       adjRow.appendChild(adjInp);
       bottomRow.appendChild(adjRow);
 
+      const restrictionRow = document.createElement('div');
+      restrictionRow.className = 'restrictionRow';
+      const restrictionLabel = document.createElement('label');
+      restrictionLabel.className = 'hint';
+      restrictionLabel.textContent = 'Placement';
+      restrictionLabel.htmlFor = 'restriction-' + i;
+      const restrictionSelect = document.createElement('select');
+      restrictionSelect.id = restrictionLabel.htmlFor;
+      for (const [value, label] of [
+        ['none','No restriction'], ['bottom','Exclude bottom row'], ['custom','Custom forbidden cells']
+      ]) {
+        const option = document.createElement('option');
+        option.value = value;
+        option.textContent = label;
+        restrictionSelect.appendChild(option);
+      }
+      restrictionSelect.value = shape.restrictionMode;
+      restrictionSelect.addEventListener('change', () => {
+        if (restrictionSelect.value === 'custom') {
+          restrictionSelect.value = shape.restrictionMode;
+          this.beginRestrictionEdit(shape);
+        } else {
+          shape.restrictionMode = restrictionSelect.value;
+          this.invalidateRestrictionSolutions();
+          this.redraw();
+        }
+      });
+      restrictionRow.appendChild(restrictionLabel);
+      restrictionRow.appendChild(restrictionSelect);
+      if (shape.restrictionMode === 'custom') {
+        const edit = document.createElement('button');
+        edit.textContent = 'Edit (' + this.activeForbiddenCount(shape.forbiddenCells) + ')';
+        edit.addEventListener('click', () => this.beginRestrictionEdit(shape));
+        restrictionRow.appendChild(edit);
+      }
+
       // Compose rows
       item.appendChild(topRow);
       item.appendChild(midRow);
       item.appendChild(bottomRow);
+      item.appendChild(restrictionRow);
       list.appendChild(item);
     });
   }
@@ -776,8 +927,8 @@ class App {
     const next = document.getElementById('btnNext');
     const info = document.getElementById('solInfo');
     const total = this.solutionMasks.length;
-    prev.disabled = !(total > 1 && this.solutionIndex > 0);
-    next.disabled = !(total > 1 && this.solutionIndex < total - 1);
+    prev.disabled = !!this.restrictionEdit || !(total > 1 && this.solutionIndex > 0);
+    next.disabled = !!this.restrictionEdit || !(total > 1 && this.solutionIndex < total - 1);
     info.textContent = `${total ? this.solutionIndex + 1 : 0} / ${total}`;
   }
   showPrevSolution() { if (this.solutionIndex > 0) { this.solutionIndex--; this.applySolutionByIndex(this.solutionIndex); } }
@@ -834,6 +985,8 @@ class App {
    *  Multithreaded solver + Prism + Directed Adjacency constraints
    * ================================ */
   find_placement() {
+    if (this.restrictionEdit) return;
+    const searchVersion = ++this.searchVersion;
     this.board.hideMessage();
     this.board.filled.clear();
     this.solutionMasks = []; this.solutionIndex = 0; this.decodeHelpers = null; this.updateSolutionControls();
@@ -896,6 +1049,8 @@ class App {
               const q = pq + dq, r = pr + dr;
               const [cx, cy] = axial_to_oddq([q, r]);
               if (!(0 <= cx && cx < W && 0 <= cy && cy < H)) { ok = false; break; }
+              if (shape.restrictionMode === 'bottom' && cy === 0) { ok = false; break; }
+              if (shape.restrictionMode === 'custom' && shape.forbiddenCells.has(toKey(cx,cy))) { ok = false; break; }
               mask |= (1n << BigInt(idx_of(cx, cy)));
             }
             if (ok) placements.push(mask);
@@ -949,6 +1104,7 @@ class App {
     if (!seeds.length) { this.redraw(); this.board.drawMessage('No placement available'); return; }
 
     const finishWhenReady = (solutions) => {
+      if (searchVersion !== this.searchVersion) return;
       if (!solutions.length) {
         this.redraw(); this.board.drawMessage('No placement available'); return;
       }
@@ -1119,6 +1275,7 @@ class App {
   }
 
   redraw() {
+    if (this.restrictionEdit) { this.drawRestrictionEditor(); return; }
     this.board.draw();
     this.update_shape_list();
   }
