@@ -116,11 +116,28 @@
   #restrictionStatus { flex:1; min-width:180px; }
   #board.restrictionEditing { cursor:crosshair; outline:2px solid #d34b4b; }
   aside[inert] { opacity:.55; }
+  #presetDialog { width:min(820px, calc(100% - 24px)); max-height:90vh; border:1px solid #ccc; border-radius:14px; padding:0; color:var(--ink); background:white; }
+  #presetDialog::backdrop { background:rgba(0,0,0,.45); }
+  .presetShell { display:flex; flex-direction:column; gap:12px; padding:18px; }
+  .presetHeader,.presetTabs,.presetActions,.presetToolbar { display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
+  .presetHeader h2 { margin:0; font-size:19px; flex:1; }
+  .presetTabs button[aria-selected="true"] { background:#e6efff; border-color:#537fc3; font-weight:600; }
+  .presetToolbar select,.presetToolbar input[type="text"] { flex:1; min-width:140px; padding:8px; border:1px solid #ccc; border-radius:8px; }
+  #presetParts { display:grid; grid-template-columns:repeat(auto-fill,minmax(145px,1fr)); gap:8px; max-height:43vh; overflow:auto; }
+  .presetPart { display:grid; grid-template-columns:auto 1fr; align-items:center; gap:4px; border:1px solid #ddd; padding:8px; border-radius:8px; cursor:pointer; overflow-wrap:anywhere; }
+  .presetPart:has(input:checked) { border-color:#537fc3; background:#eef4ff; }
+  .presetPart canvas { grid-column:1/-1; width:100%; height:auto; }
+  .presetPart small { grid-column:1/-1; color:#555; }
+  #presetNotice { min-height:1.1em; color:#555; overflow-wrap:anywhere; }
+  #presetDialog [hidden] { display:none !important; }
+  .partName { flex:1; min-width:0; padding:5px 7px; border:1px solid #ddd; border-radius:6px; }
+  .shapeTop { gap:8px; }
 </style>
 </head>
 <body>
   <header>
     <button id="btnAdd">➕ Add shape</button>
+    <button id="btnPresets">Presets</button>
     <button id="btnSolve">🔎 Find placement</button>
     <button id="btnClear">🧹 Clear</button>
 
@@ -168,6 +185,32 @@
       <div id="shapeList"></div>
     </aside>
   </main>
+  <dialog id="presetDialog" aria-labelledby="presetTitle">
+    <div class="presetShell">
+      <div class="presetHeader"><h2 id="presetTitle">Upgrade presets</h2><button id="btnPresetClose">Close</button></div>
+      <div class="presetTabs" role="tablist" aria-label="Preset source">
+        <button id="tabStandard" role="tab" aria-selected="true">Standard</button>
+        <button id="tabPersonal" role="tab" aria-selected="false">Personal</button>
+      </div>
+      <div class="presetToolbar"><label for="presetSelect">Weapon / preset</label><select id="presetSelect"></select><button id="btnPresetCopy">Copy to Personal</button></div>
+      <div id="personalPresetTools" hidden>
+        <div class="presetToolbar"><label for="presetName">Name</label><input id="presetName" type="text" maxlength="100" placeholder="Weapon or preset name"></div>
+        <div class="presetActions" style="margin-top:8px">
+          <button id="btnPresetSave">Save current shapes as new</button>
+          <button id="btnPresetUpdate">Overwrite with current shapes</button>
+          <button id="btnPresetRename">Rename</button>
+          <button id="btnPresetDelete">Delete</button>
+          <button id="btnPresetImport">Import JSON</button>
+          <button id="btnPresetExport">Export JSON</button>
+          <input id="presetFile" type="file" accept=".json,application/json" hidden>
+        </div>
+      </div>
+      <div class="presetActions"><button id="btnPresetSelectAll">Select all</button><button id="btnPresetSelectNone">Deselect all</button><span id="presetSelectedCount" class="hint">0 selected</span></div>
+      <div id="presetParts"></div>
+      <div class="presetActions"><button id="btnPresetAdd" disabled>Add selected to Shapes</button></div>
+      <div id="presetNotice" class="hint" role="status"></div>
+    </div>
+  </dialog>
 <script>
 /* ================================
  *  Palette (40 colors)
@@ -438,6 +481,7 @@ class Shape {
     this.cells = cloneCells(cells);
     this.color = color;
     this.pivot = get_pivot(this.cells) || [0,0];
+    this.name = "";
     this.prism = false;          // whether this shape must be adjacent to other prisms
     this.adjacentTo = null;      // index (0-based) of the shape it must touch; null = disabled
     this.restrictionMode = "none"; // none | bottom | custom
@@ -533,6 +577,290 @@ function chunk(arr, k) {
   return out;
 }
 
+/* Presets use independent copies of shape data; never save solution masks. */
+const PRESET_STORAGE_KEY = 'mycopunk-layout.personal-presets.v1';
+const STANDARD_PRESETS = Array.from({length: 15}, (_, i) => ({
+  name: 'Weapon ' + (i + 1), shapes: []
+}));
+
+function validatePresetList(input) {
+  if (!Array.isArray(input) || input.length > 500) throw Error('Invalid preset list.');
+  function coord(v) {
+    if (!Array.isArray(v) || v.length !== 2 || !v.every(n => Number.isInteger(n) && n >= 0 && n < 50))
+      throw Error('Invalid cell coordinate (expected 0–49).');
+    return [v[0], v[1]];
+  }
+  function cellList(values, allowEmpty) {
+    if (!Array.isArray(values) || values.length > 2500 || (!allowEmpty && !values.length)) throw Error('Invalid shape cells.');
+    const unique = new Map();
+    for (const value of values) { const c = coord(value); unique.set(toKey(...c), c); }
+    return [...unique.values()];
+  }
+  return input.map(p => {
+    if (!p || typeof p.name !== 'string' || !p.name.trim() || p.name.length > 100 ||
+        !Array.isArray(p.shapes) || p.shapes.length > 500) throw Error('Invalid preset name or shapes.');
+    return {
+      name: p.name.trim(),
+      shapes: p.shapes.map((s, i) => {
+        if (!s || typeof s !== 'object') throw Error('Invalid shape.');
+        const mode = s.restrictionMode ?? 'none';
+        if (!['none','bottom','custom'].includes(mode)) throw Error('Unknown placement restriction.');
+        const target = s.adjacentTo ?? null;
+        if (target !== null && (!Number.isInteger(target) || target < 0 || target >= p.shapes.length || target === i))
+          throw Error('Invalid adjacent part index.');
+        return {
+          name: typeof s.name === 'string' ? s.name.slice(0,100) : '',
+          cells: cellList(s.cells, false),
+          color: typeof s.color === 'string' && /^#[0-9a-f]{6}$/i.test(s.color) ? s.color : COLORS[i % COLORS.length],
+          prism: s.prism === true,
+          adjacentTo: target,
+          restrictionMode: mode,
+          forbiddenCells: cellList(s.forbiddenCells ?? [], true)
+        };
+      })
+    };
+  });
+}
+
+function shapeToPreset(shape, index, total) {
+  return {
+    name: shape.name || '',
+    cells: cloneCells(shape.cells),
+    color: shape.color,
+    prism: !!shape.prism,
+    adjacentTo: Number.isInteger(shape.adjacentTo) && shape.adjacentTo >= 0 &&
+      shape.adjacentTo < total && shape.adjacentTo !== index ? shape.adjacentTo : null,
+    restrictionMode: shape.restrictionMode || 'none',
+    forbiddenCells: [...shape.forbiddenCells].map(fromKey)
+  };
+}
+
+function shapesFromPreset(preset, selected, offset) {
+  const indices = [...new Set(selected)].sort((a,b) => a-b);
+  const newIndex = new Map(indices.map((i, n) => [i, offset+n]));
+  return indices.map(i => {
+    const data = preset.shapes[i];
+    const shape = new Shape(data.cells, data.color);
+    shape.name = data.name;
+    shape.prism = data.prism;
+    shape.adjacentTo = newIndex.has(data.adjacentTo) ? newIndex.get(data.adjacentTo) : null;
+    shape.restrictionMode = data.restrictionMode;
+    shape.forbiddenCells = new Set(data.forbiddenCells.map(c => toKey(...c)));
+    return shape;
+  });
+}
+
+class PresetLibrary {
+  constructor(app) {
+    this.app = app;
+    this.dialog = document.getElementById('presetDialog');
+    this.tab = 'standard';
+    this.index = 0;
+    this.selected = new Set();
+    this.personal = [];
+    this.notice = '';
+    this.storageReadFailed = false;
+    try {
+      const raw = localStorage.getItem(PRESET_STORAGE_KEY);
+      if (raw) this.personal = validatePresetList(JSON.parse(raw).presets);
+    } catch (e) {
+      this.storageReadFailed = true;
+      this.notice = 'Could not read saved presets. New data will remain in this session; export a backup.';
+    }
+    this.standard = validatePresetList(STANDARD_PRESETS);
+    // Optional separate file overrides the placeholder catalog on GitHub Pages.
+    // Offline use still has the same fifteen initial slots.
+    if (typeof location !== 'undefined' && /^https?:$/.test(location.protocol) && typeof fetch === 'function') {
+      fetch(new URL('presets.json', location.href), {cache:'no-cache'})
+        .then(r => r.ok ? r.json() : null)
+        .then(data => {
+          if (!data) return;
+          if (data.version !== 1) throw Error('Unsupported standard preset version.');
+          this.standard = validatePresetList(data.presets);
+          if (this.tab === 'standard') { this.index = 0; this.selected.clear(); if (this.dialog.open) this.render(); }
+        }).catch(() => { /* bundled empty catalog is the fallback */ });
+    }
+    const on = (id, event, handler) => document.getElementById(id).addEventListener(event, handler);
+    on('btnPresets','click', () => this.open());
+    on('btnPresetClose','click', () => this.dialog.close());
+    on('tabStandard','click', () => this.switchTab('standard'));
+    on('tabPersonal','click', () => this.switchTab('personal'));
+    on('presetSelect','change', e => { this.index = Number(e.target.value); this.selected.clear(); this.render(); });
+    on('btnPresetSelectAll','click', () => { const p = this.current; this.selected = new Set(p ? p.shapes.map((_,i)=>i) : []); this.render(); });
+    on('btnPresetSelectNone','click', () => { this.selected.clear(); this.render(); });
+    on('btnPresetAdd','click', () => this.addSelected());
+    on('btnPresetCopy','click', () => this.copyStandard());
+    on('btnPresetSave','click', () => this.saveNew());
+    on('btnPresetUpdate','click', () => this.updateCurrent());
+    on('btnPresetRename','click', () => this.renameCurrent());
+    on('btnPresetDelete','click', () => this.deleteCurrent());
+    on('btnPresetExport','click', () => this.exportFile());
+    on('btnPresetImport','click', () => document.getElementById('presetFile').click());
+    on('presetFile','change', async e => {
+      const file = e.target.files?.[0]; e.target.value = '';
+      if (!file) return;
+      try {
+        if (file.size > 10 * 1024 * 1024) throw Error('File too large (10 MB maximum).');
+        this.importText(await file.text());
+      } catch (err) { this.setNotice(err.message || 'Import failed.'); }
+    });
+  }
+  get list() { return this.tab === 'standard' ? this.standard : this.personal; }
+  get current() { return this.list[this.index] || null; }
+  open() {
+    if (this.app.restrictionEdit) return;
+    this.render();
+    if (!this.dialog.open) this.dialog.showModal();
+  }
+  switchTab(tab) {
+    this.tab = tab; this.index = 0; this.selected.clear(); this.render();
+  }
+  setNotice(message) { this.notice = message; document.getElementById('presetNotice').textContent = message; }
+  uniqueName(name, list = this.personal) {
+    const base = name.slice(0,90);
+    let result = name, n = 2;
+    while (list.some(p => p.name === result)) result = base + ' (' + n++ + ')';
+    return result;
+  }
+  persist(next, message) {
+    const clean = validatePresetList(next);
+    this.personal = clean;
+    try {
+      if (this.storageReadFailed) throw Error('Previous storage was unreadable.');
+      localStorage.setItem(PRESET_STORAGE_KEY, JSON.stringify({version:1,presets:clean}));
+      this.setNotice(message);
+    } catch (e) {
+      this.setNotice(message + ' Browser storage unavailable; export a JSON backup before closing.');
+    }
+  }
+  readName() {
+    const name = document.getElementById('presetName').value.trim();
+    if (!name || name.length > 100) { this.setNotice('Enter a preset name (1–100 characters).'); return null; }
+    return name;
+  }
+  snapshot() { return this.app.shapes.map((s,i,a) => shapeToPreset(s,i,a.length)); }
+  saveNew() {
+    const name = this.readName(); if (!name) return;
+    try {
+      this.persist([...this.personal,{name:this.uniqueName(name),shapes:this.snapshot()}], 'Saved current registered shapes.');
+      this.tab='personal'; this.index=this.personal.length-1; this.selected.clear(); this.render();
+    } catch(e) { this.setNotice(e.message); }
+  }
+  updateCurrent() {
+    if (this.tab !== 'personal' || !this.current) return;
+    if (!window.confirm('Replace the selected preset with the current registered shapes?')) return;
+    try {
+      const next=this.personal.map((p,i)=>i===this.index?{name:p.name,shapes:this.snapshot()}:p);
+      this.persist(next,'Preset updated.'); this.selected.clear(); this.render();
+    } catch (e) { this.setNotice(e.message); }
+  }
+  renameCurrent() {
+    if (this.tab!=='personal'||!this.current) return;
+    const name=this.readName(); if(!name)return;
+    try {
+      const others=this.personal.filter((_,i)=>i!==this.index);
+      const next=this.personal.map((p,i)=>i===this.index?{...p,name:this.uniqueName(name,others)}:p);
+      this.persist(next,'Preset renamed.'); this.render();
+    } catch(e) { this.setNotice(e.message); }
+  }
+  deleteCurrent() {
+    if (this.tab!=='personal'||!this.current) return;
+    if (!window.confirm('Delete personal preset "' + this.current.name + '"?')) return;
+    try {
+      this.persist(this.personal.filter((_,i)=>i!==this.index),'Preset deleted.');
+      this.index=Math.max(0,Math.min(this.index,this.personal.length-1)); this.selected.clear(); this.render();
+    } catch(e) { this.setNotice(e.message); }
+  }
+  copyStandard() {
+    if(this.tab!=='standard'||!this.current)return;
+    try {
+      this.persist([...this.personal,{...this.current,name:this.uniqueName(this.current.name)}],'Copied to Personal.');
+      this.tab='personal';this.index=this.personal.length-1;this.selected.clear();this.render();
+    }catch(e){this.setNotice(e.message);}
+  }
+  addSelected() {
+    if (!this.current || !this.selected.size || this.app.restrictionEdit) return;
+    const shapes=shapesFromPreset(this.current,this.selected,this.app.shapes.length);
+    this.app.invalidateRestrictionSolutions();
+    this.app.board.clear_all(); this.app.current_shape_coords=[];
+    this.app.shapes.push(...shapes);
+    this.app.color_index += shapes.length;
+    this.app.redraw(); this.dialog.close();
+    this.setNotice('Added '+shapes.length+' part(s).');
+  }
+  exportFile() {
+    if(!this.personal.length){this.setNotice('No personal presets to export.');return;}
+    const blob=new Blob([JSON.stringify({version:1,presets:this.personal},null,2)],{type:'application/json'});
+    const url=URL.createObjectURL(blob);
+    const link=document.createElement('a');link.href=url;link.download='mycopunk-presets.json';link.click();
+    setTimeout(()=>URL.revokeObjectURL(url),1000);
+    this.setNotice('JSON export started.');
+  }
+  importText(text) {
+    const data=JSON.parse(text);
+    if(!data||data.version!==1)throw Error('Unsupported JSON format/version.');
+    const incoming=validatePresetList(data.presets);
+    if(!incoming.length)throw Error('No presets in file.');
+    const next=[...this.personal];
+    for(const p of incoming)next.push({...p,name:this.uniqueName(p.name,next)});
+    this.persist(next,'Imported '+incoming.length+' preset(s). Existing presets retained.');
+    this.tab='personal';this.index=next.length-incoming.length;this.selected.clear();this.render();
+  }
+  render() {
+    const el=id=>document.getElementById(id);
+    for(const [id,tab] of [['tabStandard','standard'],['tabPersonal','personal']]){
+      el(id).setAttribute('aria-selected',String(this.tab===tab));
+    }
+    const personal=this.tab==='personal';
+    el('personalPresetTools').hidden=!personal;
+    el('btnPresetCopy').hidden=personal;
+    const select=el('presetSelect');select.innerHTML='';
+    for(let i=0;i<this.list.length;i++){
+      const option=document.createElement('option');option.value=String(i);
+      option.textContent=this.list[i].name+' ('+this.list[i].shapes.length+')';select.appendChild(option);
+    }
+    if(!this.list.length){
+      const option=document.createElement('option');option.value='';option.textContent='No personal presets';select.appendChild(option);
+    }
+    select.disabled=!this.list.length;select.value=this.list.length?String(this.index):'';
+    el('presetName').value=personal?(this.current?.name||''):'';
+    const p=this.current, count=p?.shapes.length||0;
+    el('btnPresetCopy').disabled=!p;
+    for(const id of ['btnPresetUpdate','btnPresetRename','btnPresetDelete'])el(id).disabled=!p;
+    el('btnPresetExport').disabled=!this.personal.length;
+    el('btnPresetSelectAll').disabled=!count;el('btnPresetSelectNone').disabled=!this.selected.size;
+    const grid=el('presetParts');grid.innerHTML='';
+    if(!count){
+      const msg=document.createElement('p');msg.className='hint';
+      msg.textContent=personal?'Register shapes in the main tool, then save them here.':'No standard parts registered yet.';
+      grid.appendChild(msg);
+    }
+    for(let i=0;i<count;i++){
+      const data=p.shapes[i], card=document.createElement('label');card.className='presetPart';
+      const check=document.createElement('input');check.type='checkbox';check.checked=this.selected.has(i);
+      check.addEventListener('change',()=>{
+        if(check.checked)this.selected.add(i);else this.selected.delete(i);
+        this.updateSelection();
+      });
+      const caption=document.createElement('span');caption.textContent=data.name||'Part '+(i+1);
+      const canvas=document.createElement('canvas');canvas.width=160;canvas.height=90;
+      new Shape(data.cells,data.color).drawToCanvas(canvas);
+      const meta=document.createElement('small');meta.textContent=[
+        data.cells.length+' cells',data.prism?'Prism':'',data.restrictionMode==='bottom'?'No bottom row':data.restrictionMode==='custom'?'Custom restriction':'',
+        data.adjacentTo!==null?'Adjacent to '+(data.adjacentTo+1):''
+      ].filter(Boolean).join(' · ');
+      card.appendChild(check);card.appendChild(caption);card.appendChild(canvas);card.appendChild(meta);grid.appendChild(card);
+    }
+    el('presetNotice').textContent=this.notice;
+    this.updateSelection();
+  }
+  updateSelection() {
+    document.getElementById('btnPresetAdd').disabled=!this.selected.size;
+    document.getElementById('btnPresetSelectNone').disabled=!this.selected.size;
+    document.getElementById('presetSelectedCount').textContent=this.selected.size+' selected';
+  }
+}
+
 /* ================================
  *  App
  * ================================ */
@@ -606,7 +934,8 @@ class App {
         if (e.key === 'Escape') { e.preventDefault(); this.finishRestrictionEdit(false); }
         return;
       }
-      if (e.key === 'Enter' && !e.ctrlKey && !e.metaKey && !['SELECT','BUTTON'].includes(e.target?.tagName)) {
+      if (this.presets?.dialog.open) return;
+      if (e.key === 'Enter' && !e.ctrlKey && !e.metaKey && !['SELECT','BUTTON','INPUT','TEXTAREA'].includes(e.target?.tagName) && !e.target?.isContentEditable) {
         const t = e.target;
         if (t !== this.inpW && t !== this.inpH) { e.preventDefault(); this.add_shape(); }
       }
@@ -627,6 +956,7 @@ class App {
     this.solutionIndex = 0;
     this.decodeHelpers = null;
     this.updateSolutionControls();
+    this.presets = new PresetLibrary(this);
 
     this.redraw();
   }
@@ -701,6 +1031,11 @@ class App {
   remove_shape(index) {
     if (index >= 0 && index < this.shapes.length) {
       this.shapes.splice(index, 1);
+      for (const shape of this.shapes) {
+        if (shape.adjacentTo === index) shape.adjacentTo = null;
+        else if (Number.isInteger(shape.adjacentTo) && shape.adjacentTo > index) shape.adjacentTo--;
+      }
+      this.invalidateRestrictionSolutions();
       this.redraw();
     }
   }
@@ -744,7 +1079,7 @@ class App {
     document.getElementById('restrictionTools').hidden = !active;
     document.querySelector('aside').inert = active;
     this.canvas.classList.toggle('restrictionEditing', active);
-    for (const id of ['btnAdd','btnSolve','btnClear','inpW','inpH','maxSol','disableRotation']) {
+    for (const id of ['btnAdd','btnSolve','btnClear','btnPresets','inpW','inpH','maxSol','disableRotation']) {
       document.getElementById(id).disabled = active;
     }
     this.updateSolutionControls();
@@ -811,6 +1146,13 @@ class App {
       idxBadge.className = 'badge indexBadge';
       idxBadge.textContent = `#${i}`;
       topRow.appendChild(idxBadge);
+      const nameInput = document.createElement('input');
+      nameInput.type = 'text'; nameInput.className = 'partName';
+      nameInput.maxLength = 100; nameInput.placeholder = 'Part name (optional)';
+      nameInput.setAttribute('aria-label','Shape '+i+' name');
+      nameInput.value = shape.name || '';
+      nameInput.addEventListener('input', () => { shape.name = nameInput.value; });
+      topRow.appendChild(nameInput);
 
       // Middle row: canvas (left) + controls (right)
       const midRow = document.createElement('div');
